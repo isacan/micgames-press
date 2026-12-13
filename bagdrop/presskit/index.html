@@ -1,0 +1,515 @@
+<!doctype html>
+<!-- Bag Drop press kit. Tools/presskit/make.sh copies this page with the screenshots, capsules, art, trailer and a zip
+     of everything into Builds/press/presskit, ready to upload to micgames.net as it is. The page shows the light copies
+     in images/web/ and links to the full-size files; 87 becomes the zip's size. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bag Drop — Press Kit</title>
+<meta name="description" content="Press kit for Bag Drop, a cozy baggage-hall job sim for Windows, macOS and Steam Deck by Mic Games. Trailer, screenshots, key art, logos and facts.">
+<meta property="og:title" content="Bag Drop — Press Kit">
+<meta property="og:description" content="A cozy baggage-hall job sim on little Cloudberry Island. Out on Steam 25 February 2027; free demo out now.">
+<meta property="og:image" content="https://press.micgames.net/bagdrop/presskit/images/web/main_capsule.jpg">
+<meta name="theme-color" content="#8FD0F0">
+<link rel="icon" href="images/web/icon.png">
+<style>
+  @font-face { font-family: Black; src: url("fonts/Nunito-Black.ttf"); font-display: swap; }
+  @font-face { font-family: Body; src: url("fonts/Nunito.ttf"); font-weight: 400 900; font-display: swap; }
+  :root {
+    --ink: #4A3428; --muted: #8A6D58; --paper: #FFF6E6; --card: #FFFDF8; --line: #E9D9BD;
+    --coral: #EE7A5F; --coral-dark: #B9533E; --butter: #FFD86B; --mint: #6CC9A1; --mint-dark: #3E9A74; --sky: #8FD0F0;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  html, body { overflow-x: clip; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 Body, system-ui, sans-serif; }
+  img, video { display: block; max-width: 100%; }
+  img { height: auto; }
+  a { color: var(--coral-dark); }
+  h1, h2, h3 { font-family: Black, sans-serif; line-height: 1.08; margin: 0; font-weight: 900; }
+  h2 { font-size: clamp(32px, 4.6vw, 48px); }
+  h3 { font-size: 24px; }
+  p { margin: 0; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding-inline: 24px; }
+  .eyebrow { font: 900 13px/1 Black, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--coral); margin-bottom: 12px; }
+  section { padding: 84px 0 0; }
+  .head { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; margin-bottom: 30px; }
+  .head p { color: var(--muted); max-width: 34em; }
+
+  /* Buttons */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 24px;
+    border-radius: 999px; border: 0; cursor: pointer; text-decoration: none; font: 900 17px/1 Black, sans-serif;
+    color: #fff; background: var(--coral); box-shadow: 0 5px 0 var(--coral-dark); transition: transform .12s, box-shadow .12s; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 7px 0 var(--coral-dark); }
+  .btn:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--coral-dark); }
+  .btn svg { width: 22px; height: 22px; flex: none; }
+  .btn.mint { background: var(--mint); box-shadow: 0 5px 0 var(--mint-dark); }
+  .btn.paper { background: var(--card); color: var(--ink); box-shadow: 0 5px 0 var(--ink); outline: 3px solid var(--ink); outline-offset: -3px; }
+  .btn.small { min-height: 42px; padding: 0 18px; font-size: 15px; box-shadow: 0 4px 0 var(--coral-dark); }
+
+  /* Top bar */
+  .bar { position: sticky; top: 0; z-index: 20; background: rgba(255, 246, 230, .92); backdrop-filter: blur(10px); border-bottom: 3px solid var(--ink); }
+  .bar .wrap { display: flex; align-items: center; gap: 20px; height: 64px; }
+  .bar .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font: 900 20px/1 Black, sans-serif; }
+  .bar .brand img { width: 36px; height: 36px; border-radius: 9px; border: 2px solid var(--ink); }
+  .bar .brand span { font: 800 12px/1 Body, sans-serif; letter-spacing: .1em; text-transform: uppercase; padding: 5px 9px; border-radius: 999px; background: var(--butter); }
+  .bar nav { display: flex; gap: 22px; margin-left: auto; }
+  .bar nav a { color: var(--ink); text-decoration: none; font-weight: 800; font-size: 16px; }
+  .bar nav a:hover { color: var(--coral); }
+
+  /* Hero: the wide art shown whole (its left third is open sky, where the logo sits), the pitch and buttons below */
+  .hero { position: relative; background: var(--sky); }
+  .hero-art { position: relative; }
+  .hero-bg { width: 100%; }
+  .hero .logo { position: absolute; left: 4%; top: 50%; transform: translateY(-54%); width: 25%; max-width: 440px;
+    filter: drop-shadow(0 8px 0 rgba(74, 52, 40, .2)); }
+  .hero h1 { margin: 0; }
+  .belt { height: 26px; background: radial-gradient(circle at 50% 50%, #8a7a6e 0 5px, transparent 6px) 0 50% / 44px 26px repeat-x, #4A3428;
+    border-top: 4px solid #2f211a; }
+  .hero-in { display: flex; align-items: center; justify-content: space-between; gap: 24px 40px; flex-wrap: wrap; padding-top: 30px; padding-bottom: 64px; background: var(--paper); }
+  .hero .tag { font: 900 clamp(22px, 2.4vw, 30px)/1.25 Black, sans-serif; margin: 0 0 12px; max-width: 18em; }
+  .hero .when { display: flex; gap: 8px; flex-wrap: wrap; }
+  .pill { display: inline-block; padding: 6px 13px; border-radius: 999px; background: var(--ink); color: var(--butter); font: 800 14px/1.2 Body, sans-serif; }
+  .pill.light { background: var(--card); color: var(--ink); border: 2px solid var(--ink); }
+  .hero .buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero-wrap { background: var(--paper); }
+
+  /* Facts */
+  .facts { position: relative; z-index: 4; margin-top: -30px; }
+  .facts dl { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); margin: 0; background: var(--card);
+    border: 3px solid var(--ink); border-radius: 20px; box-shadow: 0 8px 0 rgba(74, 52, 40, .2); overflow: hidden; }
+  .facts div { padding: 18px 20px; border-left: 2px dashed var(--line); }
+  .facts div:first-child { border-left: 0; }
+  .facts dt { font: 900 12px/1 Black, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+  .facts dd { margin: 0; font-weight: 800; line-height: 1.35; font-size: 16px; }
+  .facts dd small { display: block; font-weight: 600; color: var(--muted); font-size: 13px; }
+
+  /* Trailer */
+  .player { border-radius: 20px; overflow: hidden; border: 5px solid var(--ink); background: #000; box-shadow: 0 12px 0 rgba(74, 52, 40, .18); }
+  .player video { width: 100%; aspect-ratio: 16 / 9; }
+  .vids { display: grid; grid-template-columns: 1.2fr repeat(3, minmax(0, .5fr)); gap: 22px; align-items: end; margin-top: 30px; }
+  .vids .intro h3 { margin-bottom: 6px; }
+  .vids .intro p { color: var(--muted); font-size: 16px; }
+  .phone { margin: 0; }
+  .phone video { width: 100%; aspect-ratio: 9 / 16; border-radius: 18px; border: 4px solid var(--ink); background: #000; }
+  .phone figcaption { font-weight: 800; font-size: 15px; margin-top: 8px; text-align: center; }
+  .links { margin-top: 18px; font-size: 16px; color: var(--muted); }
+
+  /* Pitch */
+  .pitch { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+  .pitch .lead { font: 900 clamp(24px, 2.6vw, 30px)/1.3 Black, sans-serif; margin: 6px 0 20px; }
+  .pitch p + p { margin-top: 16px; }
+  .note { position: relative; background: var(--butter); border: 3px solid var(--ink); border-radius: 6px 22px 22px 22px; padding: 28px 28px 30px;
+    transform: rotate(1.5deg); box-shadow: 0 10px 0 rgba(74, 52, 40, .16); }
+  .note blockquote { margin: 0; font: 900 24px/1.3 Black, sans-serif; }
+  .note cite { display: block; margin-top: 12px; font-style: normal; font-weight: 800; color: var(--ink); opacity: .7; font-size: 15px; }
+  .note img { width: 150px; margin: 18px 0 -6px auto; }
+  .blurbs { margin-top: 28px; display: grid; gap: 14px; }
+  .blurb { background: var(--card); border: 2px solid var(--line); border-radius: 16px; padding: 14px 16px; font-size: 16px; }
+  .blurb header { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
+  .blurb b { font: 900 12px/1 Black, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .copy { border: 2px solid var(--ink); background: var(--card); color: var(--ink); border-radius: 999px; padding: 3px 12px; font: 800 13px/1.4 Body, sans-serif; cursor: pointer; }
+  .copy:hover { background: var(--butter); }
+
+  /* Features */
+  .row { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 52px; align-items: center; margin-bottom: 56px; }
+  .row:nth-of-type(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
+  .row:nth-of-type(even) .shot { order: 2; }
+  .shot { border-radius: 16px; overflow: hidden; border: 4px solid var(--ink); box-shadow: 0 10px 0 rgba(74, 52, 40, .16); background: var(--line); }
+  .row .shot { transform: rotate(-1deg); }
+  .row:nth-of-type(even) .shot { transform: rotate(1deg); }
+  .shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+  .num { display: inline-grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--mint); color: #fff;
+    font: 900 20px/1 Black, sans-serif; border: 3px solid var(--ink); margin-bottom: 14px; }
+  .row h3 { font-size: clamp(28px, 3vw, 36px); margin-bottom: 12px; }
+  .row p { color: var(--ink); }
+  .row p + p { margin-top: 10px; color: var(--muted); font-size: 16px; }
+  .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+  .fcard { background: var(--card); border: 3px solid var(--ink); border-radius: 18px; overflow: hidden; }
+  .fcard img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-bottom: 3px solid var(--ink); }
+  .fcard div { padding: 16px 18px 20px; }
+  .fcard h3 { font-size: 21px; margin-bottom: 6px; }
+  .fcard p { font-size: 15.5px; color: var(--muted); line-height: 1.5; }
+
+  /* Screenshots */
+  .gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .gallery button { padding: 0; border: 3px solid var(--line); border-radius: 12px; overflow: hidden; cursor: zoom-in; background: var(--line); transition: border-color .12s, transform .12s; }
+  .gallery button:hover { border-color: var(--ink); transform: translateY(-2px); }
+  .gallery button:first-child { grid-column: span 2; grid-row: span 2; }
+  .gallery img { width: 100%; height: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+
+  /* Cast */
+  .cast-band { margin-top: 84px; padding: 70px 0 0; background: linear-gradient(#BFE3EC, #FFE1A8); border-block: 4px solid var(--ink); }
+  .cast-band h2 { text-align: center; }
+  .cast-band .sub { text-align: center; color: var(--ink); opacity: .8; margin: 8px auto 0; max-width: 34em; }
+  .cast { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 10px; align-items: end; margin-top: 36px; }
+  .cast a { display: block; color: var(--ink); text-decoration: none; text-align: center; }
+  .cast img { width: 100%; height: 170px; object-fit: contain; object-position: bottom; transition: transform .15s; }
+  .cast a:hover img { transform: translateY(-6px) rotate(-2deg); }
+  .cast .who { display: block; margin-top: 4px; font: 900 18px/1.1 Black, sans-serif; }
+  .cast .role { display: block; font-size: 13px; line-height: 1.3; opacity: .75; min-height: 2.6em; }
+  .cast-band .belt { position: static; margin-top: 18px; }
+
+  /* Assets */
+  .assets { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .asset { display: flex; flex-direction: column; background: var(--card); border: 3px solid var(--ink); border-radius: 18px; overflow: hidden; color: var(--ink); text-decoration: none; transition: transform .12s; }
+  .asset:hover { transform: translateY(-3px); }
+  .asset .pv { height: 190px; display: grid; place-items: center; padding: 16px; background: var(--paper); border-bottom: 3px solid var(--ink); }
+  .asset .pv { overflow: hidden; }
+  .asset .pv img { max-height: 158px; max-width: 100%; width: auto; object-fit: contain; border-radius: 6px; }
+  .asset .pv.checker { background: repeating-conic-gradient(#efe4d0 0 25%, #fffaf0 0 50%) 0 0 / 22px 22px; }
+  .asset .pv.cover { padding: 0; }
+  .asset .pv.cover img { width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
+  .asset .meta { padding: 14px 18px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .asset .meta b { font: 900 18px/1.2 Black, sans-serif; display: block; }
+  .asset .meta small { color: var(--muted); font-size: 14px; }
+  .asset .dl { flex: none; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--mint); color: #fff; border: 2px solid var(--ink); }
+  .asset .dl svg { width: 18px; height: 18px; }
+  .zip { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 22px; padding: 22px 26px; background: var(--mint); color: #fff; }
+  .zip .big { width: 64px; height: 64px; flex: none; border-radius: 16px; background: rgba(255, 255, 255, .22); display: grid; place-items: center; }
+  .zip .big svg { width: 32px; height: 32px; }
+  .zip b { font: 900 24px/1.15 Black, sans-serif; display: block; }
+  .zip small { font-size: 15px; opacity: .92; }
+  .zip .btn { margin-left: auto; background: #fff; color: var(--mint-dark); box-shadow: 0 5px 0 var(--mint-dark); }
+
+  /* Studio */
+  .duo { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 20px; }
+  .panel { background: var(--card); border: 3px solid var(--line); border-radius: 20px; padding: 26px 28px; }
+  .panel h3 { margin-bottom: 10px; }
+  .panel p { color: var(--muted); font-size: 16.5px; }
+  .panel p + p { margin-top: 10px; }
+  .panel ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; font-weight: 700; font-size: 16.5px; }
+  .panel li span { display: block; font: 900 12px/1 Black, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+
+  /* Closing call */
+  .closing { margin-top: 84px; background: var(--coral); color: #fff; border-top: 4px solid var(--ink); }
+  .closing .wrap { display: grid; grid-template-columns: 170px minmax(0, 1fr) 170px; align-items: end; gap: 20px; padding-top: 40px; }
+  .closing .mid { text-align: center; padding-bottom: 48px; }
+  .closing h2 { font-size: clamp(30px, 4vw, 44px); }
+  .closing p { opacity: .92; margin: 8px 0 22px; }
+  .closing .btn { background: #fff; color: var(--coral-dark); box-shadow: 0 5px 0 var(--coral-dark); }
+  .closing img { width: 100%; height: auto; }
+  footer { background: var(--ink); color: #E9D9BD; text-align: center; padding: 22px 24px 28px; font-size: 14px; }
+  footer a { color: var(--butter); }
+
+  /* Lightbox */
+  dialog { border: 0; padding: 0; background: transparent; max-width: min(1280px, calc(100vw - 32px)); width: 100%; overflow: visible; }
+  dialog::backdrop { background: rgba(47, 33, 26, .86); }
+  dialog img { width: 100%; height: auto; max-height: calc(100dvh - 120px); object-fit: contain; border-radius: 12px; border: 4px solid var(--paper); background: var(--ink); }
+  .lb-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; color: var(--paper); font-weight: 800; }
+  .lb-bar a { color: var(--butter); }
+  .lb-nav { display: flex; gap: 8px; }
+  .lb-nav button { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--paper); background: transparent; color: var(--paper); font-size: 20px; cursor: pointer; }
+  .lb-nav button:hover { background: rgba(255, 246, 230, .15); }
+
+  /* Responsive */
+  @media (max-width: 1020px) {
+    .bar nav { display: none; }
+    .bar .btn { margin-left: auto; }
+    .facts dl { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .facts div:nth-child(4) { border-left: 0; }
+    .facts div:nth-child(n+4) { border-top: 2px dashed var(--line); }
+    .vids { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .vids .intro { grid-column: 1 / -1; }
+    .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cast { grid-template-columns: repeat(5, minmax(0, 1fr)); row-gap: 22px; }
+    .assets { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 760px) {
+    body { font-size: 17px; }
+    .wrap { padding-inline: 16px; }
+    .hero-in { padding-top: 22px; padding-bottom: 54px; }
+    .hero .logo { width: 30%; left: 3%; }
+    section { padding-top: 64px; }
+    .bar .wrap { height: 58px; gap: 10px; }
+    .bar .brand span { display: none; }
+    .hero .buttons .btn { flex: 1 1 100%; }
+    .facts { margin-top: -22px; }
+    .facts dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .facts div { padding: 14px 16px; }
+    .facts div:nth-child(odd) { border-left: 0; }
+    .facts div:nth-child(4) { border-left: 2px dashed var(--line); }
+    .facts div:nth-child(n+3) { border-top: 2px dashed var(--line); }
+    .vids { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .phone video { border-width: 3px; border-radius: 12px; }
+    .phone figcaption { font-size: 13px; }
+    .pitch, .row, .row:nth-of-type(even), .duo { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+    .row:nth-of-type(even) .shot { order: 0; }
+    .row { margin-bottom: 46px; }
+    .note { transform: none; }
+    .cards { grid-template-columns: minmax(0, 1fr); }
+    .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .cast { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .cast img { height: 130px; }
+    .assets { grid-template-columns: minmax(0, 1fr); }
+    .zip { flex-direction: column; align-items: flex-start; }
+    .zip .btn { margin-left: 0; width: 100%; }
+    .closing .wrap { grid-template-columns: 90px minmax(0, 1fr) 90px; gap: 8px; }
+    .closing .mid { padding-bottom: 34px; }
+    .closing .btn { width: 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="steam" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-9.96 9.2l5.36 2.21a2.8 2.8 0 0 1 1.6-.5l2.39-3.46v-.05a3.79 3.79 0 1 1 3.79 3.79h-.09l-3.4 2.43v.13a2.85 2.85 0 0 1-5.65.5L2.3 14.7A10 10 0 1 0 12 2Zm-4.72 15.2-1.23-.51a2.13 2.13 0 1 0 1.17-2.9l1.27.53a1.57 1.57 0 1 1-1.2 2.9Zm9.46-7.82a2.53 2.53 0 1 0-2.53 2.52 2.53 2.53 0 0 0 2.53-2.52Zm-4.42 0a1.9 1.9 0 1 1 1.9 1.9 1.9 1.9 0 0 1-1.9-1.9Z"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m-6-6 6 6 6-6M5 20h14"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></symbol>
+</svg>
+
+<div class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="images/web/icon.png" alt="" width="36" height="36">Bag Drop <span>Press kit</span></a>
+    <nav><a href="#trailer">Trailer</a><a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#cast">Cast</a><a href="#assets">Downloads</a></nav>
+    <a class="btn small" href="https://store.steampowered.com/app/5578220/Bag_Drop/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener"><svg><use href="#steam"/></svg>Wishlist</a>
+  </div>
+</div>
+
+<header class="hero" id="top">
+  <div class="hero-art">
+    <img class="hero-bg" src="images/web/hero.jpg" alt="Rosa, Pip and Biscuit the cat by the baggage belt, a plane outside the window" width="2400" height="775">
+    <h1><img class="logo" src="images/web/logo.png" alt="Bag Drop" width="720" height="468"></h1>
+  </div>
+  <div class="belt" aria-hidden="true"></div>
+  <div class="hero-wrap">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="tag">A cozy baggage-hall job sim on little Cloudberry Island.</p>
+      <p class="when"><span class="pill">25 February 2027</span><span class="pill light">Free demo out now</span><span class="pill light">Windows · macOS · Steam Deck</span></p>
+    </div>
+      <div class="buttons">
+        <a class="btn" href="https://store.steampowered.com/app/5578220/Bag_Drop/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener"><svg><use href="#steam"/></svg>Wishlist on Steam</a>
+        <a class="btn paper" href="#trailer"><svg><use href="#play"/></svg>Watch the trailer</a>
+      </div>
+  </div>
+  </div>
+</header>
+
+<div class="wrap facts">
+  <dl>
+    <div><dt>Developer</dt><dd>Mic Games<small>Istanbul, Türkiye</small></dd></div>
+    <div><dt>Release</dt><dd>25 February 2027<small>Free demo on Steam now</small></dd></div>
+    <div><dt>Platforms</dt><dd>Windows, macOS<small>Steam Deck, controller</small></dd></div>
+    <div><dt>Price</dt><dd>$4.99<small>Single-player</small></dd></div>
+    <div><dt>Languages</dt><dd title="English, Turkish, German, French, Italian, Spanish, Brazilian Portuguese, Polish, Russian, Simplified Chinese, Japanese, Korean">12 languages<small>EN TR DE FR IT ES PT-BR PL RU ZH JA KO</small></dd></div>
+    <div><dt>Genre</dt><dd>Cozy job sim<small>Casual, relaxing</small></dd></div>
+  </dl>
+</div>
+
+<main>
+  <section id="trailer" class="wrap">
+    <div class="head">
+      <div><p class="eyebrow">Videos</p><h2>Watch it move</h2></div>
+      <p>The trailer (1920×1080, 53 s) and three vertical clips, free to embed or re-upload with coverage. There is also a <a href="https://youtu.be/KOGS_L__KGo">cinematic trailer on YouTube</a> (38 s; its opening scene is AI-generated, the rest is gameplay).</p>
+    </div>
+    <div class="player"><video src="video/trailer.mp4" controls preload="metadata" playsinline poster="images/web/main_capsule.jpg"></video></div>
+    <div class="vids">
+      <div class="intro">
+        <h3>Vertical clips</h3>
+        <p>1080×1920 for Shorts, Reels and TikTok. <a href="video/trailer.mp4" download>Download the trailer (MP4)</a></p>
+      </div>
+      <figure class="phone"><video src="video/short-hold.mp4" controls preload="none" playsinline poster="images/web/short-hold.jpg"></video><figcaption>Packing the hold</figcaption></figure>
+      <figure class="phone"><video src="video/short-cozy-day.mp4" controls preload="none" playsinline poster="images/web/short-cozy-day.jpg"></video><figcaption>A cozy day</figcaption></figure>
+      <figure class="phone"><video src="video/short-side-jobs.mp4" controls preload="none" playsinline poster="images/web/short-side-jobs.jpg"></video><figcaption>Side jobs</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="about" class="wrap pitch">
+    <div>
+      <p class="eyebrow">About the game</p>
+      <h2>Ever wondered where your suitcase goes after check-in?</h2>
+      <p class="lead">On little Cloudberry Island, it goes to you.</p>
+      <p><b>Bag Drop</b> is a cozy job simulator about the baggage hall. Bags roll in on the belt: read the tags, drag
+         each one onto the right flight's cart, then head out to the sunny ramp and pack the plane's hold like a puzzle.
+         There is no timer and nothing to fail.</p>
+      <p>Around the belt lives a whole small airport. Regulars at the help desk tell their stories one visit at a time.
+         Rosa, the head of baggage, leaves a list each morning. Pip works the ramp, the crew each take their tea a
+         different way, and Biscuit, the airport cat, rides the belt between the suitcases.</p>
+      <div class="blurbs">
+        <div class="blurb"><header><b>In one line</b><button class="copy" type="button">Copy</button></header>
+          <p data-copy>Bag Drop is a cozy baggage-hall job sim: sort suitcases, pack each plane's hold like a puzzle and get to know the regulars of a little island airport.</p></div>
+        <div class="blurb"><header><b>Short description</b><button class="copy" type="button">Copy</button></header>
+          <p data-copy>Sort the bags, pack the hold, pour the tea. Bag Drop is a cozy job sim set in the baggage hall of little Cloudberry Island Airport, with no timer and nothing to fail. Coming to Windows, macOS and Steam Deck on 25 February 2027, with a free demo on Steam now.</p></div>
+      </div>
+    </div>
+    <aside class="note">
+      <blockquote>“There is no timer and nothing to fail. The planes wait for you, and the tea's in the pot.”</blockquote>
+      <cite>The one rule of Cloudberry's baggage hall</cite>
+      <img src="images/web/art/cat_asleep.png" alt="Biscuit the cat, asleep" width="400" height="400" loading="lazy">
+    </aside>
+  </section>
+
+  <section id="features" class="wrap">
+    <div class="head"><div><p class="eyebrow">Features</p><h2>A day in the baggage hall</h2></div></div>
+
+    <article class="row">
+      <div class="shot"><img src="images/web/shots/01-hall.jpg" alt="The baggage hall: bags on the belt, flight carts below" loading="lazy" width="1600" height="900"></div>
+      <div><span class="num">1</span><h3>Sort the bags</h3>
+        <p>Bags roll in on the belt. Read the tags at a glance, turn face-down ones over, puzzle out the torn ones and drag each suitcase onto the right flight's cart.</p>
+        <p>Golf bags for Juniper Isle, surfboards for Tidewater, a cat carrier for Hollow Bay: every island packs differently.</p></div>
+    </article>
+    <article class="row">
+      <div class="shot"><img src="images/web/shots/02-hold.jpg" alt="Packing a plane's cargo hold" loading="lazy" width="1600" height="900"></div>
+      <div><span class="num">2</span><h3>Pack the hold</h3>
+        <p>Head out to the sunny ramp and load each jet like a puzzle: heavy bags low, fragile ones on top, nothing on the cat carrier, and keep it balanced.</p>
+        <p>The plane waits until every bag is aboard.</p></div>
+    </article>
+    <article class="row">
+      <div class="shot"><img src="images/web/shots/05-xray.jpg" alt="The X-ray check side job" loading="lazy" width="1600" height="900"></div>
+      <div><span class="num">3</span><h3>Little jobs on the side</h3>
+        <p>X-ray checks, repacking burst bags, towelling off wet ones after a storm and finding owners on the passenger lists.</p>
+        <p>Each day brings a house rule of its own, and a bag with a story in it.</p></div>
+    </article>
+
+    <div class="cards">
+      <div class="fcard"><img src="images/web/shots/03-regular.jpg" alt="A regular at the help desk" loading="lazy" width="1600" height="900"><div><h3>People with stories</h3><p>Six regulars, a crew to get to know, letters and presents for your windowsill.</p></div></div>
+      <div class="fcard"><img src="images/web/shots/10-winter.jpg" alt="The hall in winter" loading="lazy" width="1600" height="900"><div><h3>A year on Cloudberry</h3><p>Seasons, festivals, storms and snow, special days, and new islands you choose.</p></div></div>
+      <div class="fcard"><img src="images/web/shots/18-shelf.jpg" alt="The souvenir shelf" loading="lazy" width="1600" height="900"><div><h3>Collect and grow</h3><p>Lost property, a spotter's book, stickers, souvenirs, levels and perks.</p></div></div>
+      <div class="fcard"><img src="images/web/shots/04-tea.jpg" alt="The tea round" loading="lazy" width="1600" height="900"><div><h3>Made to unwind</h3><p>No clock pressure, a lo-fi radio, mouse, controller or Steam Deck touchscreen.</p></div></div>
+    </div>
+  </section>
+
+  <section id="screenshots" class="wrap">
+    <div class="head">
+      <div><p class="eyebrow">Screenshots</p><h2>Straight from the game</h2></div>
+      <p>19 shots, 1920×1080 PNG. Click one to see it large and download the full-size file.</p>
+    </div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <div class="cast-band" id="cast">
+    <div class="wrap">
+      <p class="eyebrow" style="text-align:center">The cast</p>
+      <h2>Meet Cloudberry's baggage hall</h2>
+      <p class="sub">Transparent PNGs, painted large for print and thumbnails. Click one for the full-size file.</p>
+      <div class="cast">
+        <a href="images/cast/rosa_wave.png"><img src="images/web/cast/rosa_wave.png" alt="Rosa" loading="lazy"><span class="who">Rosa</span><span class="role">Head of baggage</span></a>
+        <a href="images/cast/pip_wave.png"><img src="images/web/cast/pip_wave.png" alt="Pip" loading="lazy"><span class="who">Pip</span><span class="role">The ramp hand</span></a>
+        <a href="images/cast/cat.png"><img src="images/web/cast/cat.png" alt="Biscuit" loading="lazy"><span class="who">Biscuit</span><span class="role">The airport cat</span></a>
+        <a href="images/cast/regular0_wave.png"><img src="images/web/cast/regular0_wave.png" alt="Agnes" loading="lazy"><span class="who">Agnes</span><span class="role">Flies to Puffin Rock</span></a>
+        <a href="images/cast/regular1_wave.png"><img src="images/web/cast/regular1_wave.png" alt="Bo" loading="lazy"><span class="who">Bo</span><span class="role">Flies to Tidewater</span></a>
+        <a href="images/cast/regular2_wave.png"><img src="images/web/cast/regular2_wave.png" alt="Cleo" loading="lazy"><span class="who">Cleo</span><span class="role">Flies to Larkspur</span></a>
+        <a href="images/cast/regular3_wave.png"><img src="images/web/cast/regular3_wave.png" alt="Dev" loading="lazy"><span class="who">Dev</span><span class="role">Flies to Hollow Bay</span></a>
+        <a href="images/cast/regular4_wave.png"><img src="images/web/cast/regular4_wave.png" alt="Esme" loading="lazy"><span class="who">Esme</span><span class="role">Flies to Juniper Isle</span></a>
+        <a href="images/cast/regular5_wave.png"><img src="images/web/cast/regular5_wave.png" alt="Hugo" loading="lazy"><span class="who">Hugo</span><span class="role">Flies to Port Aldous</span></a>
+      </div>
+    </div>
+    <div class="belt" aria-hidden="true"></div>
+  </div>
+
+  <section id="assets" class="wrap">
+    <div class="head">
+      <div><p class="eyebrow">Downloads</p><h2>Logos and key art</h2></div>
+      <p>Free to use in coverage of the game. Everything is also in one zip.</p>
+    </div>
+    <div class="assets">
+      <a class="asset zip" href="bag-drop-presskit.zip" download>
+        <span class="big"><svg><use href="#down"/></svg></span>
+        <span><b>Everything in one zip</b><small>Screenshots, key art, logo, cast, trailer, vertical clips and the press release · 87 MB</small></span>
+        <span class="btn">Download .zip</span>
+      </a>
+      <a class="asset" href="images/library_logo.png" download><span class="pv checker"><img src="images/web/logo.png" alt="" loading="lazy"></span>
+        <span class="meta"><span><b>Logo</b><small>Transparent PNG · 1107×720</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+      <a class="asset" href="images/icon.png" download><span class="pv"><img src="images/web/icon.png" alt="" loading="lazy" style="border-radius:24px;border:3px solid var(--ink)"></span>
+        <span class="meta"><span><b>Game icon</b><small>PNG · 1024×1024</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+      <a class="asset" href="images/key_art_16x9.png" download><span class="pv cover"><img src="images/web/key_art_16x9.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><span><b>Key art, 16:9</b><small>PNG · 1920×1080</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+      <a class="asset" href="images/key_art_square.png" download><span class="pv"><img src="images/web/key_art_square.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><span><b>Key art, square</b><small>PNG · 1024×1024</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+      <a class="asset" href="images/main_capsule.png" download><span class="pv cover"><img src="images/web/main_capsule.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><span><b>Key art</b><small>PNG · 1232×706</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+      <a class="asset" href="images/vertical_capsule.png" download><span class="pv"><img src="images/web/vertical_capsule.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><span><b>Key art, portrait</b><small>PNG · 748×896</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+      <a class="asset" href="images/library_hero.png" download><span class="pv cover"><img src="images/web/hero.jpg" alt="" loading="lazy" style="object-position:70% 50%"></span>
+        <span class="meta"><span><b>Wide art, no logo</b><small>PNG · 3840×1240</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+      <a class="asset" href="images/header_capsule.png" download><span class="pv cover"><img src="images/web/header_capsule.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><span><b>Header art</b><small>PNG · 920×430</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+    </div>
+  </section>
+
+  <section id="studio" class="wrap">
+    <div class="duo">
+      <div class="panel">
+        <p class="eyebrow">The studio</p>
+        <h3>About Mic Games</h3>
+        <p>Mic Games is a small independent studio in Istanbul that has shipped more than a dozen bright, friendly mobile games. Bag Drop is its first game made for PC and Steam Deck.</p>
+        <p>Read the <a href="press-release.md">press release</a> (plain text) or see our other games at <a href="https://micgames.net">micgames.net</a>.</p>
+      </div>
+      <div class="panel">
+        <p class="eyebrow">Get in touch</p>
+        <ul>
+          <li><span>Press &amp; keys</span><a href="mailto:info@micgames.net?subject=Bag%20Drop%20press">info@micgames.net</a></li>
+          <li><span>Steam</span><a href="https://store.steampowered.com/app/5578220/Bag_Drop/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener">store.steampowered.com/app/5578220</a></li>
+          <li><span>Website</span><a href="https://micgames.net">micgames.net</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="closing">
+    <div class="wrap">
+      <img src="images/web/art/rosa_mug.png" alt="" width="222" height="400" loading="lazy">
+      <div class="mid">
+        <h2>The tea's in the pot.</h2>
+        <p>Play the free demo on Steam, and add Bag Drop to your wishlist to hear when it opens its doors on 25 February 2027.</p>
+        <a class="btn" href="https://store.steampowered.com/app/5578220/Bag_Drop/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener"><svg><use href="#steam"/></svg>Wishlist on Steam</a>
+      </div>
+      <img src="images/web/art/pip_mug.png" alt="" width="222" height="400" loading="lazy" style="transform:scaleX(-1)">
+    </div>
+  </div>
+</main>
+
+<footer>Bag Drop © 2026 Mic Games. Screenshots, art and video may be used for coverage of the game. <a href="mailto:info@micgames.net">info@micgames.net</a></footer>
+
+<dialog id="lightbox" aria-label="Screenshot">
+  <img alt="">
+  <div class="lb-bar">
+    <span><span id="lb-name"></span> · <a id="lb-full" href="#" download>Full-size PNG</a></span>
+    <span class="lb-nav"><button type="button" data-step="-1" aria-label="Previous">‹</button><button type="button" data-step="1" aria-label="Next">›</button><button type="button" data-close aria-label="Close">✕</button></span>
+  </div>
+</dialog>
+
+<script>
+  const shots = ["01-hall","02-hold","03-regular","04-tea","05-xray","06-lost-property","07-route-permit","08-festival",
+    "09-lost-tag","10-winter","11-storm","12-todays-way","13-crew","14-letter","15-spotter","16-evening","17-level-up",
+    "18-shelf","19-title"];
+  const label = (s) => s.slice(3).replace(/-/g, " ").replace("xray", "X-ray").replace(/^./, (c) => c.toUpperCase());
+  document.getElementById("gallery").innerHTML = shots.map((s, i) =>
+    `<button type="button" data-i="${i}" aria-label="${label(s)}"><img loading="lazy" src="images/${i === 0 ? "web/shots" : "screenshots/thumbs"}/${s}.jpg" alt="${label(s)}" width="640" height="360"></button>`).join("");
+
+  const box = document.getElementById("lightbox");
+  const boxImg = box.querySelector("img");
+  let at = 0;
+  const show = (i) => {
+    at = (i + shots.length) % shots.length;
+    boxImg.src = `images/web/shots/${shots[at]}.jpg`;
+    boxImg.alt = label(shots[at]);
+    document.getElementById("lb-name").textContent = `${at + 1} / ${shots.length} · ${label(shots[at])}`;
+    document.getElementById("lb-full").href = `images/screenshots/${shots[at]}.png`;
+  };
+  document.getElementById("gallery").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-i]");
+    if (b) { show(+b.dataset.i); box.showModal(); }
+  });
+  box.addEventListener("click", (e) => {
+    if (e.target === box || e.target.closest("[data-close]")) box.close();
+    const step = e.target.closest("[data-step]");
+    if (step) show(at + +step.dataset.step);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (!box.open) return;
+    if (e.key === "ArrowRight") show(at + 1);
+    if (e.key === "ArrowLeft") show(at - 1);
+  });
+
+  document.querySelectorAll(".copy").forEach((b) => b.addEventListener("click", async () => {
+    const text = b.closest(".blurb").querySelector("[data-copy]").textContent.trim();
+    try { await navigator.clipboard.writeText(text); b.textContent = "Copied"; } catch { b.textContent = "Select it"; }
+    setTimeout(() => (b.textContent = "Copy"), 1600);
+  }));
+</script>
+</body>
+</html>

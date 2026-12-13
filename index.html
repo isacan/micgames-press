@@ -1,0 +1,57 @@
+<!doctype html>
+<!-- press.micgames.net: the list of press kits. Each card opens a game's kit (<game>/presskit/, copied in by publish.sh). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mic Games — Press</title>
+<meta name="description" content="Press kits for Mic Games' Steam games: Corrupt State, Bag Drop and Grand Avenue Hotel. Trailers, screenshots, key art, logos and facts, free to use in coverage.">
+<meta property="og:title" content="Mic Games — Press">
+<meta property="og:description" content="Press kits for Corrupt State, Bag Drop and Grand Avenue Hotel.">
+<meta property="og:image" content="https://press.micgames.net/corruptstate/presskit/images/web/main_capsule.jpg">
+<meta name="theme-color" content="#16131f">
+<style>
+  :root { --bg: #16131f; --card: #211c2e; --line: #3a3350; --ink: #f4eff8; --muted: #b6adc6; --accent: #ff7a59;
+    --sans: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: radial-gradient(90% 60% at 50% 0%, #2a2340, var(--bg) 70%); color: var(--ink); font: 17px/1.6 var(--sans); min-height: 100vh; }
+  a { color: inherit; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 56px 0 36px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .08em; text-decoration: none; }
+  .brand span { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--accent); color: #fff; }
+  h1 { font-size: clamp(34px, 5vw, 54px); line-height: 1.1; margin: 28px 0 10px; }
+  header p { color: var(--muted); max-width: 36em; margin: 0; }
+  .kits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; padding-bottom: 56px; }
+  .kit { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+    text-decoration: none; transition: transform .15s, border-color .15s; }
+  .kit:hover { transform: translateY(-3px); border-color: var(--accent); }
+  .kit img { width: 100%; height: auto; aspect-ratio: 1232 / 706; object-fit: cover; display: block; }
+  .kit div { padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .kit b { font-size: 21px; }
+  .kit small { color: var(--accent); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 12px; }
+  .kit p { margin: 0; color: var(--muted); font-size: 15.5px; }
+  .kit .go { margin-top: auto; padding-top: 10px; font-weight: 700; font-size: 15px; }
+  footer { border-top: 1px solid var(--line); padding: 22px 0 30px; color: var(--muted); font-size: 14px; }
+  footer a { color: var(--ink); }
+  @media (max-width: 900px) { .kits { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="https://micgames.net"><span>M</span>MIC GAMES</a>
+  <h1>Press kits</h1>
+  <p>Trailers, screenshots, key art, logos and facts for our Steam games, free to use in coverage. For keys and
+     interviews, write to <a href="mailto:info@micgames.net?subject=Press">info@micgames.net</a>.</p>
+</header>
+<main class="wrap kits">
+  <a class="kit" href="corruptstate/presskit/"><img src="corruptstate/presskit/images/web/main_capsule.jpg" alt="Corrupt State" width="1232" height="706">
+    <div><small>On Steam 24 December 2026</small><b>Corrupt State</b><p>A darkly comic politics tycoon: from a dusty little shop to the presidency, one rigged tender at a time.</p><span class="go">Open the press kit →</span></div></a>
+  <a class="kit" href="bagdrop/presskit/"><img src="bagdrop/presskit/images/web/main_capsule.jpg" alt="Bag Drop" width="1232" height="706">
+    <div><small>On Steam 25 February 2027</small><b>Bag Drop</b><p>A cozy baggage-hall job sim on little Cloudberry Island. No timer, nothing to fail.</p><span class="go">Open the press kit →</span></div></a>
+  <a class="kit" href="grandavenue/presskit/"><img src="grandavenue/presskit/images/web/main_capsule.jpg" alt="Grand Avenue Hotel" width="1232" height="706">
+    <div><small>Out now in Early Access</small><b>Grand Avenue Hotel</b><p>A hands-on hotel management sim: run the front desk yourself and earn the fifth star.</p><span class="go">Open the press kit →</span></div></a>
+</main>
+<footer><div class="wrap">© 2026 Mic Games · <a href="https://micgames.net">micgames.net</a> · <a href="mailto:info@micgames.net">info@micgames.net</a></div></footer>
+</body>
+</html>
