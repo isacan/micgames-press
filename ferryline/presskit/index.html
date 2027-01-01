@@ -1,0 +1,117 @@
+<!doctype html>
+<!-- Ferryline press kit. make.sh fills in the braces and copies the media beside this page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferryline — Press Kit</title>
+<meta name="description" content="Press kit for Ferryline: Car Ferry Simulator by Mic Games. Steam Early Access in January 2027 for Windows, macOS and Linux. Trailer, screenshots, key art, logo and facts.">
+<meta property="og:title" content="Ferryline — Press Kit">
+<meta property="og:description" content="Load the cars, cast off, and berth her gently. A car ferry simulator, in Steam Early Access in January 2027.">
+<meta property="og:image" content="https://press.micgames.net/ferryline/presskit/images/web/main_capsule.jpg">
+<meta name="theme-color" content="#0d2030">
+<link rel="icon" href="images/web/icon.png">
+<style>
+@font-face { font-family: Barlow; font-weight: 400 600; font-display: swap; src: url(fonts/Barlow-SemiBold.ttf); }
+@font-face { font-family: Barlow; font-weight: 700; font-display: swap; src: url(fonts/Barlow-Bold.ttf); }
+:root { --deep: #0d2030; --panel: #14303f; --line: #2a4a5a; --foam: #eef6f5; --mist: #a9c2c8; --teal: #2fb5b0; --orange: #f2703a; color-scheme: dark; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { margin: 0; background: var(--deep); color: var(--foam); font: 17px/1.6 system-ui, "Segoe UI", sans-serif; }
+h1, h2, h3, b, nav, .btn, dt, .stripe { font-family: Barlow, sans-serif; }
+a { color: var(--teal); } img { max-width: 100%; display: block; }
+.wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+.bar { position: sticky; top: 0; z-index: 5; background: #0d2030f2; border-bottom: 1px solid var(--line); }
+.bar .wrap { display: flex; align-items: center; gap: 24px; min-height: 60px; }
+.bar b { font-size: 20px; } .bar nav { display: flex; gap: 20px; margin-left: auto; }
+.bar nav a { color: var(--mist); text-decoration: none; } .bar nav a:hover { color: var(--foam); }
+.btn { display: inline-block; background: var(--orange); color: #1b0d05; padding: 12px 22px; border-radius: 6px; font-weight: 700; text-decoration: none; }
+.btn.ghost { background: none; color: var(--foam); box-shadow: inset 0 0 0 2px var(--mist); }
+.hero { position: relative; min-height: min(78vh, 760px); display: flex; align-items: end; background: #0d2030 center/cover; }
+.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 25%, #0d2030 100%); }
+.hero .wrap { position: relative; z-index: 1; width: 100%; padding-bottom: 40px; }
+.hero h1 { margin: 0 0 8px; } .hero h1 img { width: min(560px, 88vw); }
+.hero p { font-size: 21px; max-width: 36em; margin: 0 0 22px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 22px 28px; margin: 0; padding: 28px 0; border-block: 1px solid var(--line); }
+dt { color: var(--teal); } dd { margin: 0; font-weight: 600; } dd small { display: block; color: var(--mist); font-weight: 400; font-size: 14.5px; line-height: 1.4; }
+section { padding: 72px 0 0; }
+h2 { font-size: clamp(30px, 4vw, 44px); line-height: 1.1; margin: 0 0 12px; text-wrap: balance; }
+h3 { font-size: 26px; line-height: 1.2; margin: 0 0 8px; }
+section > p { color: var(--mist); max-width: 42em; margin: 0 0 26px; }
+video { width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; display: block; }
+.two { display: grid; grid-template-columns: 1.1fr 1fr; gap: 44px; align-items: start; }
+.blurb { background: var(--panel); border-radius: 8px; padding: 18px 20px; margin-bottom: 16px; }
+.blurb header { display: flex; justify-content: space-between; align-items: center; } .blurb p { margin: 8px 0 0; color: var(--mist); }
+button { font: inherit; color: var(--foam); background: none; border: 1px solid var(--line); border-radius: 6px; padding: 5px 14px; cursor: pointer; }
+button:hover { border-color: var(--teal); } :focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.row { display: grid; grid-template-columns: 1.5fr 1fr; gap: 36px; align-items: center; margin-bottom: 40px; }
+.row:nth-of-type(even) > :first-child { order: 2; } .row img { border-radius: 8px; } .row p { margin: 0; color: var(--mist); }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 32px; }
+.grid > div { border-top: 1px solid var(--line); padding: 16px 0 22px; }
+.grid b { font-size: 20px; } .grid span { color: var(--teal); display: block; } .grid p { margin: 4px 0 0; color: var(--mist); }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.gallery button { padding: 0; border: 0; border-radius: 6px; overflow: hidden; } .gallery img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+.gallery button:hover img { filter: brightness(1.12); }
+.assets { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 18px; margin-top: 24px; }
+.asset { color: var(--foam); text-decoration: none; } .asset span { display: grid; place-items: center; height: 170px; background: var(--panel); border-radius: 8px; margin-bottom: 8px; padding: 12px; }
+.asset img { max-height: 146px; } .asset small { display: block; color: var(--mist); } .asset:hover span { box-shadow: inset 0 0 0 2px var(--teal); }
+footer { margin-top: 72px; border-top: 1px solid var(--line); padding: 24px 0 36px; color: var(--mist); font-size: 15px; }
+dialog { border: 0; padding: 0; background: #06121b; color: var(--foam); max-width: 96vw; } dialog::backdrop { background: #040c12e0; }
+dialog img { max-height: 84vh; } dialog div { display: flex; gap: 10px; align-items: center; padding: 10px 14px; } dialog a { margin-right: auto; }
+@media (max-width: 800px) { .bar nav { display: none; } .bar .btn { margin-left: auto; } .two, .row { grid-template-columns: minmax(0, 1fr); } .row:nth-of-type(even) > :first-child { order: 0; } .grid, .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hero p { font-size: 18px; } }
+@media (max-width: 480px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap"><img src="images/web/icon.png" alt="" width="34" height="34"><b>Ferryline press kit</b>
+  <nav><a href="#trailer">Trailer</a><a href="#about">About</a><a href="#fleet">Fleet</a><a href="#screenshots">Screenshots</a><a href="#downloads">Downloads</a></nav>
+  <a class="btn" href="https://store.steampowered.com/app/5910940/?utm_source=presskit&amp;utm_medium=web">Wishlist</a></div></div>
+<header class="hero"><img src="images/screenshots/12-sunset.jpg" alt="A Ferryline car ferry under way" width="1920" height="1080">
+  <div class="wrap"><h1><img src="images/web/logo.png" alt="Ferryline: Car Ferry Simulator"></h1>
+  <p>Load the cars, cast off, steer through the traffic and berth her gently at the far quay.</p>
+  <div class="buttons"><a class="btn" href="ferryline-presskit.zip" download>Download everything (66 MB)</a><a class="btn ghost" href="https://store.steampowered.com/app/5910940/?utm_source=presskit&amp;utm_medium=web">View on Steam</a></div></div></header>
+<main class="wrap">
+<dl>
+  <div><dt>Release</dt><dd>January 2027<small>Steam Early Access, about 12 months</small></dd></div>
+  <div><dt>Platforms</dt><dd>Windows, macOS, Linux<small>macOS on Apple silicon; native Linux version for Steam Deck</small></dd></div>
+  <div><dt>Developer</dt><dd>Mic Games<small>Istanbul · published by CoddyKit</small></dd></div>
+  <div><dt>Price</dt><dd>$14.99<small>€14.49 · £12.39, regional prices on Steam</small></dd></div>
+  <div><dt>Languages</dt><dd>12<small>EN FR IT DE ES PT-BR RU PL TR JA KO ZH</small></dd></div>
+  <div><dt>Play</dt><dd>Single-player<small>Full controller support, 32 achievements, Steam Cloud</small></dd></div>
+</dl>
+<section id="trailer"><h2>Trailer</h2><p>1:06 at 1920 × 1080, recorded in the game. Free to embed or re-upload with coverage.</p>
+  <video src="video/ferryline-trailer.mp4" controls preload="none" playsinline poster="images/web/trailer.jpg"></video>
+  <p style="margin-top:12px"><a href="video/ferryline-trailer.mp4" download>Download the trailer (MP4)</a></p></section>
+<section id="about" class="two"><div><h2>The whole job of a short crossing</h2>
+  <p>Your ship has real weight and momentum, the sea moves her, and a smooth landing is something you earn. Every crossing is scored for safety, timing, loading and berthing.</p>
+  <p>Take any ferry over any of the six maps in a free crossing, or found your own ferry company and build it up from one small boat. Walk your ship from the wheelhouse to the car deck, go ashore, and get to know the regulars who look in on the bridge.</p></div>
+  <div><div class="blurb"><header><b>In one line</b><button type="button" class="copy">Copy</button></header><p data-copy>Ferryline is a car ferry simulator about the whole job of a short crossing: load the cars, cast off, steer through the traffic and berth her gently at the far quay.</p></div>
+  <div class="blurb"><header><b>Short description</b><button type="button" class="copy">Copy</button></header><p data-copy>Captain a car ferry on six original crossings, from a Caribbean reef passage to a North Sea channel. Load the cars, cast off, steer through the traffic and berth her gently. Or found your own ferry company: sell tickets on the quay, buy ships, hire crews and watch your harbour grow.</p></div></div></section>
+<section id="features"><article class="row"><img src="images/screenshots/02-harbour.jpg" alt="Your own ferry company" loading="lazy" width="1920" height="1080"><div><h3>Your own ferry company</h3><p>Choose a name, an emblem and a colour, and start with one small ferry and an office under your own sign. Your harbour is a place you walk in: sell tickets, buy ships and berths, hire captains and crews, and open harbours on all six maps.</p></div></article><article class="row"><img src="images/screenshots/03-loading.jpg" alt="Load her level" loading="lazy" width="1920" height="1080"><div><h3>Load her level</h3><p>Call the waiting lanes forward by hand or leave it to the deck crew. The ship trims and heels under the weight, an ambulance goes first, and dangerous goods need their place.</p></div></article><article class="row"><img src="images/screenshots/07-storm.jpg" alt="Any hour, any weather" loading="lazy" width="1920" height="1080"><div><h3>Any hour, any weather</h3><p>Sail at dawn, at noon or at night, in clear skies, fog, rain, snow or a storm.</p></div></article><article class="row"><img src="images/screenshots/13-tow.jpg" alt="When things go wrong" loading="lazy" width="1920" height="1080"><div><h3>When things go wrong</h3><p>Engines fail, nets foul the propeller and a hard contact damages the hull. Repair at sea, call Coastal Safety for a tow, or limp home.</p></div></article></section>
+<section id="fleet"><h2>Six ferries</h2><p>Each one handles differently.</p><div class="grid"><div><b>Puffin 27</b><span>27 m · 9 kn</span><p>A small harbour ferry for eight cars: light, quick to turn.</p></div><div><b>Tern 42</b><span>42 m · 11 kn</span><p>An island ferry with her wheelhouse on a bridge across the deck.</p></div><div><b>Heron 58</b><span>58 m · 12 kn</span><p>Hybrid-electric: quiet on batteries, charged at the quay, no funnel.</p></div><div><b>Classic 67</b><span>67 m · 11 kn</span><p>The double-ended workhorse: cars, vans, trucks and coaches.</p></div><div><b>Express 88</b><span>88 m · 36 kn</span><p>A fast catamaran on waterjets that turns on the spot.</p></div><div><b>Albatross 112</b><span>112 m · 15 kn</span><p>The flagship: five lanes on an enclosed deck, saloons and a sun deck.</p></div></div></section>
+<section><h2>Six crossings</h2><p>Every map is a fictional place with its own terminals, towns and traffic.</p><div class="grid"><div><b>Caribbean</b><p>A marked reef passage from Port Marisol to Tamarind Cay.</p></div><div><b>Strait</b><p>A busy strait between two waterfront towns.</p></div><div><b>Fjord</b><p>Quiet water, waterfalls and snow, Norwegian style.</p></div><div><b>Mediterranean</b><p>A summer crossing past cliffs and a lighthouse.</p></div><div><b>North Sea</b><p>A buoyed channel between drying sandbanks.</p></div><div><b>Karst Bay</b><p>Limestone towers straight out of the sea.</p></div></div></section>
+<section id="screenshots"><h2>Screenshots</h2><p>14 pictures at 1920 × 1080, taken in the game. Click one to see it large.</p><div class="gallery" id="gallery"></div></section>
+<section id="downloads"><h2>Logo and key art</h2><p>Free to use in coverage of the game. The zip has all of it, with the screenshots, the trailer and the press release.</p>
+  <div class="buttons"><a class="btn" href="ferryline-presskit.zip" download>Download the zip (66 MB)</a><a class="btn ghost" href="press-release.md">Press release</a></div>
+  <div class="assets"><a class="asset" href="images/logo.png" download><span><img src="images/web/logo.png" alt="" loading="lazy"></span><b>Logo</b><small>Transparent PNG</small></a><a class="asset" href="images/logo_dark.png" download><span style="background:#eef6f5"><img src="images/web/logo_dark.png" alt="" loading="lazy"></span><b>Logo, dark letters</b><small>For light pages, transparent PNG</small></a><a class="asset" href="images/icon.png" download><span><img src="images/web/icon.png" alt="" loading="lazy"></span><b>Icon</b><small>PNG, 512 × 512</small></a><a class="asset" href="images/key_art.png" download><span><img src="images/web/main_capsule.jpg" alt="" loading="lazy"></span><b>Key art</b><small>PNG, 1232 × 706</small></a><a class="asset" href="images/wide_art.png" download><span><img src="images/web/wide_art.jpg" alt="" loading="lazy"></span><b>Wide art, no logo</b><small>PNG, 3840 × 1240</small></a><a class="asset" href="images/key_art_portrait.png" download><span><img src="images/web/key_art_portrait.jpg" alt="" loading="lazy"></span><b>Portrait key art</b><small>PNG, 600 × 900</small></a></div></section>
+<section class="two"><div><h2>Mic Games</h2><p>A small independent studio in Istanbul that has shipped more than a dozen mobile games. On Steam it also makes Corrupt State, Bag Drop, Finance Life and Grand Avenue Hotel. All press kits: <a href="https://press.micgames.net">press.micgames.net</a>.</p></div>
+  <div><h2>Contact</h2><p>For keys, interviews and anything else, write to <a href="mailto:info@micgames.net?subject=Ferryline%20press">info@micgames.net</a>.</p></div></section>
+</main>
+<footer><div class="wrap">Ferryline: Car Ferry Simulator © 2026 Mic Games / CoddyKit. Every place, ship and company in the game is fictional.</div></footer>
+<dialog id="box" aria-label="Screenshot"><img alt=""><div><a href="#" download>Full-size JPG</a><button type="button" data-step="-1">Previous</button><button type="button" data-step="1">Next</button><button type="button" data-close>Close</button></div></dialog>
+<script>
+const shots = ["01-caribbean", "02-harbour", "03-loading", "04-north-sea", "05-wheelhouse", "06-karst-bay", "07-storm", "08-at-the-helm", "09-mediterranean", "10-snow-in-the-fjord", "11-found-your-company", "12-sunset", "13-tow", "14-night-crossing"];
+const label = (s) => s.slice(3).replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase());
+gallery.innerHTML = shots.map((s, i) => `<button type="button" data-i="${i}"><img loading="lazy" src="images/screenshots/thumbs/${s}.jpg" alt="${label(s)}" width="720" height="405"></button>`).join("");
+let at = 0;
+const show = (i) => { at = (i + shots.length) % shots.length; const src = `images/screenshots/${shots[at]}.jpg`, img = box.querySelector("img"); img.src = src; img.alt = label(shots[at]); box.querySelector("a").href = src; };
+gallery.addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { show(+b.dataset.i); box.showModal(); } });
+box.addEventListener("click", (e) => { if (e.target === box || e.target.closest("[data-close]")) box.close(); const s = e.target.closest("[data-step]"); if (s) show(at + +s.dataset.step); });
+document.addEventListener("keydown", (e) => { if (box.open && e.key === "ArrowRight") show(at + 1); if (box.open && e.key === "ArrowLeft") show(at - 1); });
+document.querySelectorAll(".copy").forEach((b) => b.addEventListener("click", async () => { try { await navigator.clipboard.writeText(b.closest(".blurb").querySelector("[data-copy]").textContent); b.textContent = "Copied"; } catch { b.textContent = "Select it"; } setTimeout(() => (b.textContent = "Copy"), 1600); }));
+</script>
+</body>
+</html>

@@ -1,0 +1,464 @@
+<!doctype html>
+<!-- Teacher of the Nile press kit. Tools/presskit/make.sh copies this page with the screenshots, capsules, logo, trailer,
+     loops, fonts and a zip of everything into Builds/press/presskit, ready to upload as it is (make.sh site also publishes
+     it at press.micgames.net/teacherofthenile/presskit). The page shows the light copies in images/web/ and the
+     thumbnails, and links to the full-size files; 58 becomes the zip's size. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teacher of the Nile — Press Kit</title>
+<meta name="description" content="Press kit for Teacher of the Nile, a story adventure in Ancient Egypt for Windows, macOS and Linux by Mic Games. On Steam 11 February 2027. Trailer, screenshots, key art, logo and facts.">
+<meta property="og:title" content="Teacher of the Nile — Press Kit">
+<meta property="og:description" content="A modern teacher is pulled back to Ancient Egypt, with a pyramid to raise and a quarry camp that learns to run itself. On Steam 11 February 2027.">
+<meta property="og:image" content="https://press.micgames.net/teacherofthenile/presskit/images/web/main_capsule.jpg">
+<meta name="theme-color" content="#1F4C8F">
+<link rel="icon" href="images/web/icon.png">
+<style>
+  /* The game's own type (Lora for titles, Nunito for text) and its UI kit: papyrus sheets, gold rims, lapis ink and the
+     painted frieze that edges its panels. */
+  @font-face { font-family: "Nile Title"; font-weight: 400 700; font-display: swap; src: url(fonts/Lora.ttf) format("truetype"); }
+  @font-face { font-family: "Nile Body"; font-weight: 200 1000; font-display: swap; src: url(fonts/Nunito.ttf) format("truetype"); }
+  :root {
+    --sand: #F8EFDB; --papyrus: #F3E4C1; --papyrus-2: #E8D19F; --gold: #C99A3B; --gold-2: #F1CE72; --lapis: #1F4C8F; --lapis-2: #2F63B0;
+    --night: #14264A; --ink: #3B2A1A; --soft: #6B5438; --red: #B5432F; --line: #DCC48F;
+    --title: "Nile Title", Georgia, serif; --body: "Nile Body", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --frieze: repeating-linear-gradient(90deg, var(--lapis) 0 26px, var(--gold-2) 26px 32px, var(--red) 32px 46px, var(--gold-2) 46px 52px);
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+  html, body { overflow-x: clip; }
+  body { margin: 0; background: var(--sand); color: var(--ink); font: 500 18px/1.65 var(--body); }
+  img, video { display: block; max-width: 100%; }
+  img { height: auto; }
+  a { color: var(--lapis); }
+  h1, h2, h3, p { margin: 0; }
+  h2, h3 { font-family: var(--title); font-weight: 700; line-height: 1.14; letter-spacing: -.01em; text-wrap: balance; }
+  h2 { font-size: clamp(31px, 4vw, 47px); }
+  h3 { font-size: 25px; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding-inline: 24px; }
+  section { padding: 96px 0 0; }
+  .frieze { height: 10px; background: var(--frieze); border-block: 2px solid var(--gold); }
+  .head { display: flex; justify-content: space-between; align-items: end; gap: 14px 40px; flex-wrap: wrap; margin-bottom: 32px; }
+  .head p { color: var(--soft); max-width: 32em; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 26px; border-radius: 999px;
+    border: 3px solid var(--gold); text-decoration: none; cursor: pointer; font: 800 17px/1 var(--body); color: #fff;
+    background: linear-gradient(180deg, var(--lapis-2), var(--lapis)); box-shadow: 0 8px 20px -8px rgba(59, 42, 26, .6); transition: transform .15s, filter .15s; }
+  .btn:hover { transform: translateY(-2px); filter: brightness(1.1); }
+  .btn svg { width: 21px; height: 21px; flex: none; }
+  .btn.ghost { color: var(--ink); background: linear-gradient(180deg, var(--papyrus), var(--papyrus-2)); }
+  .btn.small { min-height: 42px; padding: 0 18px; font-size: 15px; border-width: 2px; }
+  :focus-visible { outline: 3px solid var(--lapis-2); outline-offset: 3px; }
+
+  .bar { position: sticky; top: 0; z-index: 20; background: rgba(248, 239, 219, .95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .bar .wrap { display: flex; align-items: center; gap: 22px; height: 68px; }
+  .bar .brand { display: flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; font: 700 20px/1 var(--title); white-space: nowrap; }
+  .bar .brand img { width: 40px; height: 40px; border-radius: 10px; }
+  .bar .brand span { font: 800 13px/1 var(--body); color: var(--red); }
+  .bar nav { display: flex; gap: 22px; margin-left: auto; }
+  .bar nav a { white-space: nowrap; color: var(--soft); text-decoration: none; font-weight: 700; font-size: 15.5px; }
+  .bar nav a:hover { color: var(--lapis); }
+
+  /* Hero: the wide key art; the name sits in the open sky left of the pyramid */
+  .hero-art { position: relative; }
+  .hero-bg { width: 100%; aspect-ratio: 2560 / 1000; max-height: 80vh; min-height: 440px; object-fit: cover; object-position: 50% 72%; }
+  .hero h1 { position: absolute; left: max(24px, calc(50% - 566px)); top: 11%; width: min(480px, 40%); }
+  .hero h1 img { width: 100%; }
+  .hero-in { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 24px 56px; align-items: center; padding-block: 44px 0; }
+  .hero .tag { font: 600 clamp(21px, 2.3vw, 27px)/1.45 var(--title); }
+  .hero .when { margin-top: 14px; font-weight: 800; color: var(--red); }
+  .hero .when span { color: var(--soft); }
+  .hero .buttons { display: flex; flex-direction: column; gap: 12px; }
+
+  .facts dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 52px 0 0; border-top: 2px solid var(--gold); }
+  .facts div { padding: 18px 20px 18px 0; border-bottom: 1px solid var(--line); }
+  .facts dt { font-size: 15px; font-weight: 700; color: var(--soft); }
+  .facts dd { margin: 2px 0 0; font: 700 21px/1.3 var(--title); }
+  .facts dd small { display: block; font: 600 15px/1.45 var(--body); color: var(--soft); margin-top: 3px; }
+
+  /* A framed picture: gold rim, like the game's panels */
+  .frame { border-radius: 14px; overflow: hidden; border: 4px solid var(--gold); background: #000; box-shadow: 0 22px 44px -26px rgba(59, 42, 26, .75); }
+  .frame video, .frame img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+  .under { display: flex; justify-content: space-between; gap: 8px 24px; flex-wrap: wrap; margin-top: 16px; color: var(--soft); font-size: 16px; }
+
+  .pitch { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 60px; align-items: start; }
+  .pitch .lead { font: 600 clamp(21px, 2.2vw, 25px)/1.45 var(--title); color: var(--lapis); margin: 16px 0 20px; }
+  .pitch p + p { margin-top: 16px; }
+  .blurbs { display: grid; gap: 18px; }
+  .blurb { background: linear-gradient(180deg, var(--papyrus), var(--papyrus-2)); border: 3px solid var(--gold); border-radius: 14px; padding: 18px 22px 20px; font-size: 16.5px; }
+  .blurb header { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .blurb b { font: 700 19px/1.2 var(--title); }
+  .copy { border: 2px solid var(--gold); background: var(--sand); color: var(--ink); border-radius: 999px; padding: 5px 15px; font: 800 14px/1.3 var(--body); cursor: pointer; }
+  .copy:hover { background: #fff; }
+
+  .row { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 54px; align-items: center; margin-bottom: 68px; }
+  .row:last-child { margin-bottom: 0; }
+  .row:nth-of-type(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }
+  .row:nth-of-type(even) .frame { order: 2; }
+  .row h3 { font-size: clamp(26px, 2.8vw, 35px); margin-bottom: 14px; }
+  .row p + p { margin-top: 12px; color: var(--soft); }
+
+  /* The road through the story: a wall painting's band at night */
+  .story { margin-top: 104px; background: var(--night); color: #F6EAD0; }
+  .story .wrap { padding-block: 84px 92px; }
+  .story .head p { color: #C9CFDD; }
+  .story ol { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 60px; }
+  .story li { break-inside: avoid; padding: 15px 0; border-top: 1px solid rgba(241, 206, 114, .3); }
+  .story li b { display: block; font: 700 21px/1.3 var(--title); color: var(--gold-2); }
+  .story li span { font-size: 16.5px; color: #DDE1EA; }
+
+  .cast { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 60px; margin: 0; }
+  .cast div { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 18px; padding: 15px 0; border-top: 1px solid var(--line); }
+  .cast dt { font: 700 19px/1.4 var(--title); }
+  .cast dd { margin: 0; font-size: 16.5px; line-height: 1.55; color: var(--soft); }
+
+  .gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .gallery button { padding: 0; border: 3px solid var(--line); border-radius: 10px; overflow: hidden; cursor: zoom-in; background: var(--papyrus); }
+  .gallery button:hover { border-color: var(--gold); }
+  .gallery img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+
+  .assets { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+  .asset { display: flex; flex-direction: column; background: #FFF9EC; border: 2px solid var(--line); border-radius: 14px; overflow: hidden; color: var(--ink); text-decoration: none; transition: border-color .15s, transform .15s; }
+  .asset:hover { border-color: var(--gold); transform: translateY(-3px); }
+  .asset .pv { height: 176px; display: grid; place-items: center; padding: 16px; background: var(--papyrus); overflow: hidden; }
+  .asset .pv.sky { background: linear-gradient(180deg, #2B5797, #8CC7D0); }
+  .asset .pv img { max-height: 144px; max-width: 100%; width: auto; object-fit: contain; border-radius: 6px; }
+  .asset .pv.cover { padding: 0; }
+  .asset .pv.cover img { width: 100%; height: 100%; max-height: none; object-fit: cover; border-radius: 0; }
+  .asset .meta { padding: 13px 16px 16px; }
+  .asset .meta b { display: block; font: 700 18px/1.25 var(--title); }
+  .asset .meta small { color: var(--soft); font-size: 14.5px; }
+  .zip { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 24px; padding: 24px 28px; border: 3px solid var(--gold); background: linear-gradient(180deg, var(--papyrus), var(--papyrus-2)); }
+  .zip b { font: 700 25px/1.2 var(--title); display: block; }
+  .zip small { font-size: 16px; color: var(--soft); }
+  .zip .btn { margin-left: auto; }
+
+  .duo { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 60px; }
+  .duo h2 { font-size: 31px; margin-bottom: 14px; }
+  .duo p + p { margin-top: 14px; }
+  .duo ul { list-style: none; padding: 0; margin: 0; }
+  .duo li { padding: 12px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+  .duo li span { display: block; font-size: 15px; font-weight: 700; color: var(--soft); }
+
+  .closing { position: relative; margin-top: 104px; isolation: isolate; color: #fff; text-align: center; }
+  .closing > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+  .closing::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(20, 38, 74, .3), rgba(20, 24, 40, .82) 70%); }
+  .closing .wrap { padding-block: 200px 84px; }
+  .closing p { margin: 12px auto 28px; max-width: 34em; }
+  footer { background: var(--night); color: #C9CFDD; text-align: center; padding: 26px 24px 32px; font-size: 15px; }
+  footer a { color: var(--gold-2); }
+
+  dialog { border: 0; padding: 0; background: transparent; max-width: min(1280px, calc(100vw - 32px)); width: 100%; overflow: visible; }
+  dialog::backdrop { background: rgba(20, 24, 40, .93); }
+  dialog img { width: 100%; max-height: calc(100dvh - 120px); object-fit: contain; border-radius: 8px; }
+  .lb-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; color: #F6EAD0; font-weight: 700; font-size: 16px; }
+  .lb-bar a { color: var(--gold-2); }
+  .lb-nav { display: flex; gap: 8px; }
+  .lb-nav button { width: 46px; height: 46px; border-radius: 50%; border: 2px solid var(--gold); background: var(--night); color: #fff; font-size: 20px; cursor: pointer; }
+  .lb-nav button:hover { background: var(--lapis); }
+
+  @media (max-width: 1060px) {
+    .bar nav { display: none; }
+    .bar .btn { margin-left: auto; }
+    .assets { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cast { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 760px) {
+    body { font-size: 17px; }
+    .wrap { padding-inline: 16px; }
+    section { padding-top: 68px; }
+    .bar .wrap { height: 60px; gap: 10px; }
+    .bar .brand span { display: none; }
+    .bar .brand { font-size: 18px; }
+    .hero-bg { min-height: 0; aspect-ratio: 4 / 3.6; object-position: 60% 50%; }
+    .hero h1 { width: 74%; left: 13%; top: 6%; }
+    .hero-in, .pitch, .row, .row:nth-of-type(even), .duo { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+    .hero-in { padding-top: 30px; }
+    .row:nth-of-type(even) .frame { order: 0; }
+    .row { margin-bottom: 50px; }
+    .facts dl { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 36px; }
+    .facts dd { font-size: 18px; }
+    .story { margin-top: 72px; }
+    .story .wrap { padding-block: 60px 66px; }
+    .story ol { columns: 1; }
+    .cast div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+    .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .assets { grid-template-columns: minmax(0, 1fr); }
+    .zip { flex-direction: column; align-items: stretch; }
+    .zip .btn { margin-left: 0; }
+    .closing { margin-top: 72px; }
+    .closing .wrap { padding-block: 120px 64px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="steam" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-9.96 9.2l5.36 2.21a2.8 2.8 0 0 1 1.6-.5l2.39-3.46v-.05a3.79 3.79 0 1 1 3.79 3.79h-.09l-3.4 2.43v.13a2.85 2.85 0 0 1-5.65.5L2.3 14.7A10 10 0 1 0 12 2Zm-4.72 15.2-1.23-.51a2.13 2.13 0 1 0 1.17-2.9l1.27.53a1.57 1.57 0 1 1-1.2 2.9Zm9.46-7.82a2.53 2.53 0 1 0-2.53 2.52 2.53 2.53 0 0 0 2.53-2.52Zm-4.42 0a1.9 1.9 0 1 1 1.9 1.9 1.9 1.9 0 0 1-1.9-1.9Z"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></symbol>
+</svg>
+
+<div class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="images/web/icon.png" alt="" width="40" height="40">Teacher of the Nile <span>Press kit</span></a>
+    <nav><a href="#trailer">Trailer</a><a href="#about">About</a><a href="#features">Features</a><a href="#story">Story</a><a href="#screenshots">Screenshots</a><a href="#assets">Downloads</a></nav>
+    <a class="btn small" href="https://store.steampowered.com/app/5927140/Teacher_of_the_Nile/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener"><svg><use href="#steam"/></svg>Wishlist</a>
+  </div>
+</div>
+
+<header class="hero" id="top">
+  <div class="hero-art">
+    <img class="hero-bg" src="images/web/hero.jpg" alt="Two modern teachers waving in front of a gold-capped pyramid in the desert" width="2560" height="827">
+    <h1><img src="images/web/logo.png" alt="Teacher of the Nile" width="1200" height="540"></h1>
+  </div>
+  <div class="frieze" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div>
+      <p class="tag">A modern teacher is pulled back to Ancient Egypt, with a pyramid to raise, a vizier to outwit and a quarry camp that slowly learns to run itself.</p>
+      <p class="when">On Steam 11 February 2027 <span>for Windows, macOS and Linux</span></p>
+    </div>
+    <div class="buttons">
+      <a class="btn" href="https://store.steampowered.com/app/5927140/Teacher_of_the_Nile/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener"><svg><use href="#steam"/></svg>Wishlist on Steam</a>
+      <a class="btn ghost" href="#trailer"><svg><use href="#play"/></svg>Watch the trailer</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap facts">
+  <dl>
+    <div><dt>Developer</dt><dd>Mic Games<small>Istanbul · published by CoddyKit</small></dd></div>
+    <div><dt>Release</dt><dd>11 February 2027<small>On Steam</small></dd></div>
+    <div><dt>Platforms</dt><dd>Windows, macOS, Linux<small>Full controller support, made with Steam Deck in mind</small></dd></div>
+    <div><dt>Genre</dt><dd>Story adventure<small>With a camp to automate · single-player</small></dd></div>
+    <div><dt>Languages</dt><dd>12 languages<small>English, Turkish, German, French, Spanish, Italian, Polish, Brazilian Portuguese, Russian, Japanese, Korean, Simplified Chinese</small></dd></div>
+    <div><dt>Steam features</dt><dd>28 achievements<small>Steam Cloud · Family Sharing</small></dd></div>
+  </dl>
+</div>
+
+<main>
+  <section id="trailer" class="wrap">
+    <div class="head">
+      <h2>The trailer</h2>
+      <p>1920×1080, recorded in the game. Free to embed or re-upload with coverage.</p>
+    </div>
+    <div class="frame"><video src="video/teacher-of-the-nile-trailer.mp4" controls preload="metadata" playsinline poster="images/web/trailer.jpg"></video></div>
+    <p class="under"><span>Teacher of the Nile, trailer · 1:18</span><a href="video/teacher-of-the-nile-trailer.mp4" download>Download the trailer (MP4)</a></p>
+  </section>
+
+  <section id="about" class="wrap pitch">
+    <div>
+      <h2>Still in trainers, in the Old Kingdom</h2>
+      <p class="lead">A teacher walks home with a bag of marked homework. A flash at a museum poster, a hum, and the street turns to sand.</p>
+      <p><b>Teacher of the Nile</b> is a story adventure about one modern teacher in Ancient Egypt. The phone still lights
+         up, but nobody is coming to help. What the teacher does have is a stick, a little maths and the habit of
+         explaining things, and that turns out to be enough to pass a pharaoh's tests.</p>
+      <p>From there the game mixes three things. There is the story, with chases, duels, trials and a scheming vizier.
+         There are the great hauls, where the whole crew pulls a stone up the ramp to the work chant. And there is the
+         quarry camp, which starts with one bench and ends with a water wheel, carts on tracks and bronze robots.</p>
+      <p>It is bright and never scary. Snakes and spiders are tapped dazed with a stick, nobody is hurt, and getting
+         caught simply means trying again. The teacher can be a woman or a man; the story is the same.</p>
+    </div>
+    <div class="blurbs">
+      <div class="blurb"><header><b>In one line</b><button class="copy" type="button">Copy</button></header>
+        <p data-copy>Teacher of the Nile is a story adventure about a modern teacher pulled back to Ancient Egypt, with a pyramid to raise and a quarry camp that learns to run itself.</p></div>
+      <div class="blurb"><header><b>Short description</b><button class="copy" type="button">Copy</button></header>
+        <p data-copy>A modern teacher is pulled back to Ancient Egypt. Pass the pharaoh's tests with a stick and a little maths, haul pyramid stones to the work chant, build a quarry camp that runs itself and outwit a scheming vizier in a bright, ten-chapter story adventure. Coming to Steam on 11 February 2027 for Windows, macOS and Linux.</p></div>
+    </div>
+  </section>
+
+  <section id="features" class="wrap">
+    <div class="head"><h2>What you do in Egypt</h2>
+      <p>Every loop here was recorded in the game.</p></div>
+    <article class="row">
+      <div class="frame"><video data-loop src="video/loops/shadow.mp4" poster="video/loops/shadow.jpg" muted loop playsinline preload="none"></video></div>
+      <div><h3>Pass the pharaoh's tests</h3>
+        <p>Measure an obelisk with nothing but its shadow and your stick. Move a block with three workers, a lever and a log. Find the herb, take the venom and brew the first antidote.</p>
+        <p>Later come the five missing days of the calendar, a corner squared with a knotted cord, and the wheel, reinvented.</p></div>
+    </article>
+    <article class="row">
+      <div class="frame"><video data-loop src="video/loops/chant.mp4" poster="video/loops/chant.jpg" muted loop playsinline preload="none"></video></div>
+      <div><h3>Haul on the chant</h3>
+        <p>Every great stone goes up the ramp to the crew's work song. Heave on the beat and the whole team pulls with you; keep the rhythm and the load starts to run.</p>
+        <p>The big hauls carry the story: the tomb, the gold, red granite from the south and a machine of stone, bronze and gold.</p></div>
+    </article>
+    <article class="row">
+      <div class="frame"><video data-loop src="video/loops/camp.mp4" poster="video/loops/camp.jpg" muted loop playsinline preload="none"></video></div>
+      <div><h3>Run the quarry camp</h3>
+        <p>Dig the bed, cut the blocks and set up the benches: rope walk, bakery, brewery, papyrus press, smelter, loom and goldsmith. Hire a squad and keep it in bread and beer.</p>
+        <p>Era by era the camp learns to work alone, with carts on wooden tracks, a water wheel driving rope belts and bronze robots in the store.</p></div>
+    </article>
+    <article class="row">
+      <div class="frame"><video data-loop src="video/loops/adventure.mp4" poster="video/loops/adventure.jpg" muted loop playsinline preload="none"></video></div>
+      <div><h3>Get into trouble</h3>
+        <p>Follow glowing eyes along the ridge at night, sneak through a rival's camp, duel Big Ipi on the jetty and race a reed boat past hippos and crocodiles.</p>
+        <p>Then read a forged decree aloud in court, run from a collapsing mine and race a chariot against the vizier's best driver.</p></div>
+    </article>
+    <article class="row">
+      <div class="frame"><video data-loop src="video/loops/ending.mp4" poster="video/loops/ending.jpg" muted loop playsinline preload="none"></video></div>
+      <div><h3>Decide how it ends</h3>
+        <p>Your choices decide who comes to the farewell feast and who wears the crown when you go.</p>
+        <p>The last night is the Duat, the Egyptian underworld: steer the sun god's boat through its twelve gates, and come out at dawn with a way home.</p></div>
+    </article>
+  </section>
+
+  <div class="story" id="story">
+    <div class="frieze" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="head"><h2>The road through the story</h2>
+        <p>A prologue and ten chapters. Minor spoilers; the ending is left out.</p></div>
+      <ol>
+        <li><b>The tests and the first pyramid</b><span>A stranger in odd shoes wins the pharaoh's trust, and the building site.</span></li>
+        <li><b>The quarry camp</b><span>Ropes are cut at night, and eyes glow on the ridge.</span></li>
+        <li><b>Granite and the flood</b><span>Twelve days up the river for red stone, and home in time for the Nile to rise.</span></li>
+        <li><b>Words and numbers</b><span>Hori the scribe teaches the signs; the teacher answers with carrying tens.</span></li>
+        <li><b>Copper in the hills</b><span>Torches, spiders, mirrors and a roof that will not hold.</span></li>
+        <li><b>The wheel</b><span>Carts for the camp, a chariot race, and a friend who took a bribe.</span></li>
+        <li><b>Embalmers and goldsmiths</b><span>The palace's old cat gets a proper farewell.</span></li>
+        <li><b>Gears and bronze</b><span>Water, belts and robots, and elephants on the ropes.</span></li>
+        <li><b>The crown</b><span>The pharaoh falls ill, and the vizier makes his move.</span></li>
+        <li><b>The way home</b><span>One last machine, one last feast.</span></li>
+      </ol>
+    </div>
+    <div class="frieze" aria-hidden="true"></div>
+  </div>
+
+  <section id="cast" class="wrap">
+    <div class="head"><h2>Who you meet</h2></div>
+    <dl class="cast">
+      <div><dt>The teacher</dt><dd>A history teacher with a phone, a stick and a bag of homework. Woman or man, your choice.</dd></div>
+      <div><dt>Ankh</dt><dd>The foreman. Hands over the building site, and stays a friend.</dd></div>
+      <div><dt>Neferkare</dt><dd>The old pharaoh, who likes a question more than an answer.</dd></div>
+      <div><dt>Meri</dt><dd>Knows the river, the reed pole and the stars that bring the flood.</dd></div>
+      <div><dt>Vizier Nebka</dt><dd>Ran the king's works for twenty years, until a stranger took over in a week.</dd></div>
+      <div><dt>Old Tia</dt><dd>The healer. She knows more about the teacher's world than she says.</dd></div>
+      <div><dt>Hori</dt><dd>The scribe of the House of Life, keeper of signs and sums.</dd></div>
+      <div><dt>Thoth's ibis</dt><dd>Walks at the teacher's side. Nobody in Egypt thinks that is an accident.</dd></div>
+    </dl>
+  </section>
+
+  <section id="screenshots" class="wrap">
+    <div class="head">
+      <h2>Screenshots</h2>
+      <p><span id="shot-count"></span> shots at 1920×1080, straight from the game. Click one to see it large.</p>
+    </div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section id="assets" class="wrap">
+    <div class="head">
+      <h2>Logo and key art</h2>
+      <p>Free to use in coverage of the game.</p>
+    </div>
+    <div class="assets">
+      <a class="asset zip" href="teacher-of-the-nile-presskit.zip" download>
+        <span><b>Everything in one zip</b><small>Screenshots, key art, logo, icon, the trailer and the press release · 58 MB</small></span>
+        <span class="btn">Download .zip</span>
+      </a>
+      <a class="asset" href="images/logo.png" download><span class="pv sky"><img src="images/web/logo.png" alt="" loading="lazy"></span>
+        <span class="meta"><b>Logo</b><small>Transparent PNG · 1280×462</small></span></a>
+      <a class="asset" href="images/icon.png" download><span class="pv"><img src="images/web/icon.png" alt="" loading="lazy"></span>
+        <span class="meta"><b>Game icon</b><small>PNG · 1024×1024</small></span></a>
+      <a class="asset" href="images/main_capsule.png" download><span class="pv cover"><img src="images/web/main_capsule.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>Key art</b><small>PNG · 1232×706</small></span></a>
+      <a class="asset" href="images/library_hero.png" download><span class="pv cover"><img src="images/web/library_hero.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>Wide art, no logo</b><small>PNG · 3840×1240</small></span></a>
+      <a class="asset" href="images/vertical_capsule.png" download><span class="pv"><img src="images/web/vertical_capsule.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>Key art, portrait</b><small>PNG · 748×896</small></span></a>
+      <a class="asset" href="images/library_capsule.png" download><span class="pv"><img src="images/web/library_capsule.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>Poster</b><small>PNG · 600×900</small></span></a>
+      <a class="asset" href="images/header_capsule.png" download><span class="pv cover"><img src="images/web/header_capsule.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>Header art</b><small>PNG · 920×430</small></span></a>
+      <a class="asset" href="press-release.md" download><span class="pv"><img src="images/web/icon.png" alt="" loading="lazy"></span>
+        <span class="meta"><b>Press release</b><small>Plain text (Markdown)</small></span></a>
+    </div>
+  </section>
+
+  <section id="studio" class="wrap duo">
+    <div>
+      <h2>About Mic Games</h2>
+      <p>Mic Games is a small independent studio in Istanbul that has shipped more than a dozen mobile games. On Steam it
+         also makes <a href="https://store.steampowered.com/app/5624770/Politics_Tycoon_Corrupt_State/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener">Corrupt State</a>,
+         <a href="https://store.steampowered.com/app/5578220/Bag_Drop/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener">Bag Drop</a>,
+         <a href="https://store.steampowered.com/app/5870620/Finance_Life_Stock_Market_Investing_Simulator/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener">Finance Life</a>,
+         <a href="https://store.steampowered.com/app/5910940/Ferryline_Car_Ferry_Simulator/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener">Ferryline</a>
+         and <a href="https://store.steampowered.com/app/5551690/Grand_Avenue_Hotel/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener">Grand Avenue Hotel</a>.
+         Teacher of the Nile is published on Steam under the CoddyKit name.</p>
+      <p>See our other games at <a href="https://micgames.net">micgames.net</a> and all our press kits at
+         <a href="https://press.micgames.net">press.micgames.net</a>.</p>
+    </div>
+    <ul>
+      <li><span>Press and keys</span><a href="mailto:info@micgames.net?subject=Teacher%20of%20the%20Nile%20press">info@micgames.net</a></li>
+      <li><span>Steam page</span><a href="https://store.steampowered.com/app/5927140/Teacher_of_the_Nile/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener">store.steampowered.com/app/5927140</a></li>
+      <li><span>Website</span><a href="https://micgames.net">micgames.net</a></li>
+    </ul>
+  </section>
+
+  <div class="closing">
+    <img src="images/web/closing.jpg" alt="" width="1920" height="1080" loading="lazy">
+    <div class="wrap">
+      <h2>Class starts on 11 February 2027</h2>
+      <p>Teacher of the Nile comes to Steam for Windows, macOS and Linux.</p>
+      <a class="btn" href="https://store.steampowered.com/app/5927140/Teacher_of_the_Nile/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener"><svg><use href="#steam"/></svg>Wishlist on Steam</a>
+    </div>
+  </div>
+</main>
+
+<footer>Teacher of the Nile © 2027 Mic Games / CoddyKit. Screenshots, art and video may be used for coverage of the game. <a href="mailto:info@micgames.net">info@micgames.net</a></footer>
+
+<dialog id="lightbox" aria-label="Screenshot">
+  <img alt="">
+  <div class="lb-bar">
+    <span><span id="lb-name"></span> · <a id="lb-full" href="#" download>Full-size JPG</a></span>
+    <span class="lb-nav"><button type="button" data-step="-1" aria-label="Previous">‹</button><button type="button" data-step="1" aria-label="Next">›</button><button type="button" data-close aria-label="Close">✕</button></span>
+  </div>
+</dialog>
+
+<script>
+  const shots = ["01-chant-haul", "02-haul-the-gold", "03-chariot-race", "04-first-decree", "05-river-chase", "06-quarry-camp", "07-shadow-test", "08-copper-mines", "09-arrival", "10-golden-capstone", "11-waterwheel", "12-throne-hall", "13-jackal-night", "14-feast", "15-scale-of-maat", "16-flood-rescue", "17-sneak-reeds", "18-duat-barque"];   // filled in by make.sh from shots.txt
+  const label = (s) => s.slice(3).replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase());
+  document.getElementById("shot-count").textContent = shots.length;
+  document.getElementById("gallery").innerHTML = shots.map((s, i) =>
+    `<button type="button" data-i="${i}" aria-label="${label(s)}"><img loading="lazy" src="images/screenshots/thumbs/${s}.jpg" alt="${label(s)}" width="640" height="360"></button>`).join("");
+
+  const box = document.getElementById("lightbox");
+  const boxImg = box.querySelector("img");
+  let at = 0;
+  const show = (i) => {
+    at = (i + shots.length) % shots.length;
+    boxImg.src = `images/screenshots/${shots[at]}.jpg`;
+    boxImg.alt = label(shots[at]);
+    document.getElementById("lb-name").textContent = `${at + 1} / ${shots.length} · ${label(shots[at])}`;
+    document.getElementById("lb-full").href = `images/screenshots/${shots[at]}.jpg`;
+  };
+  document.getElementById("gallery").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-i]");
+    if (b) { show(+b.dataset.i); box.showModal(); }
+  });
+  box.addEventListener("click", (e) => {
+    if (e.target === box || e.target.closest("[data-close]")) box.close();
+    const step = e.target.closest("[data-step]");
+    if (step) show(at + +step.dataset.step);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (!box.open) return;
+    if (e.key === "ArrowRight") show(at + 1);
+    if (e.key === "ArrowLeft") show(at - 1);
+  });
+
+  // The feature loops play while they are on screen; with reduced motion they stay on their poster.
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const watch = new IntersectionObserver((es) => es.forEach(({ target, isIntersecting }) => {
+    if (isIntersecting && !still) target.play().catch(() => {}); else target.pause();
+  }), { threshold: .35 });
+  document.querySelectorAll("video[data-loop]").forEach((v) => watch.observe(v));
+
+  document.querySelectorAll(".copy").forEach((b) => b.addEventListener("click", async () => {
+    const text = b.closest(".blurb").querySelector("[data-copy]").textContent.trim();
+    try { await navigator.clipboard.writeText(text); b.textContent = "Copied"; } catch { b.textContent = "Select it"; }
+    setTimeout(() => (b.textContent = "Copy"), 1600);
+  }));
+</script>
+</body>
+</html>

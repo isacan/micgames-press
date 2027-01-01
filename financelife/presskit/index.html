@@ -1,0 +1,603 @@
+<!doctype html>
+<!-- Finance Life press kit. tools/presskit/make.sh copies this page with the screenshots, capsules, logo, trailer,
+     fonts and a zip of everything into build/press/presskit, ready to upload as it is (make.sh site also copies it to
+     press.micgames.net/financelife/presskit). The page shows the light copies in images/web/ and the thumbnails, and
+     links to the full-size files; 34 becomes the zip's size. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finance Life — Press Kit</title>
+<meta name="description" content="Press kit for Finance Life: Stock Market & Investing Simulator, a finance life sim for Windows, macOS and Linux by Mic Games. On Steam 14 January 2027, free demo out now. Trailer, screenshots, key art, logo and facts.">
+<meta property="og:title" content="Finance Life — Press Kit">
+<meta property="og:description" content="Start with a paycheck, a student loan and a tiny apartment, and race rent, inflation and rate hikes to financial freedom. On Steam 14 January 2027; free demo out now.">
+<meta property="og:image" content="https://press.micgames.net/financelife/presskit/images/web/main_capsule.jpg">
+<meta name="theme-color" content="#0B0F14">
+<link rel="icon" href="images/web/icon.png">
+<style>
+  /* The game's own type: Noto Sans (the logo and the terminal's text) and IBM Plex Mono (prices and figures). The bold
+     titles are Noto Sans with a stroke, the way the logo is drawn. */
+  @font-face { font-family: "FL Sans"; font-weight: 400 700; font-display: swap; src: url(fonts/noto-sans.ttf) format("truetype"); }
+  @font-face { font-family: "FL Mono"; font-weight: 400 700; font-display: swap; src: url(fonts/ibm-plex-mono.ttf) format("truetype"); }
+  :root {
+    /* The terminal: near-black panels, a hairline grid, amber for the brand, green and red for the candles. */
+    --bg: #0B0F14; --bg-2: #0F151C; --panel: #121A23; --panel-2: #17212C; --line: #1F2A36; --line-2: #2A3847;
+    --ink: #E8EDF2; --dim: #8B98A8; --amber: #F3B13C; --amber-hi: #FFC65C; --green: #3CCF6E; --red: #EF5350;
+    --sans: "FL Sans", "Noto Sans", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --mono: "FL Mono", "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 104px; }
+  html, body { overflow-x: clip; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17.5px/1.65 var(--sans); }
+  img, video { display: block; max-width: 100%; }
+  img { height: auto; }
+  a { color: var(--amber); }
+  h1, h2, h3 { font-weight: 500; line-height: 1.12; margin: 0; -webkit-text-stroke: .035em currentColor; paint-order: stroke fill; letter-spacing: -.005em; }
+  h2 { font-size: clamp(30px, 4vw, 46px); }
+  h3 { font-size: 23px; -webkit-text-stroke-width: .025em; }
+  p { margin: 0; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding-inline: 24px; }
+  section { padding: 100px 0 0; }
+  .mono { font-family: var(--mono); }
+  .up { color: var(--green); } .down { color: var(--red); }
+  /* The eyebrow reads like a terminal tab: a mono label after an amber cursor block. */
+  .eyebrow { display: inline-flex; align-items: center; gap: 10px; font: 500 13px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase;
+    color: var(--amber); margin-bottom: 16px; }
+  .eyebrow::before { content: ""; width: 9px; height: 15px; background: currentColor; }
+  .head { display: flex; justify-content: space-between; align-items: end; gap: 16px 40px; flex-wrap: wrap; margin-bottom: 34px; }
+  .head p { color: var(--dim); max-width: 32em; }
+
+  /* Buttons */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 24px;
+    border-radius: 6px; border: 1px solid var(--amber); cursor: pointer; text-decoration: none; font: 600 15.5px/1 var(--sans);
+    color: #17110A; background: var(--amber); transition: background .15s, transform .15s, border-color .15s; }
+  .btn:hover { background: var(--amber-hi); transform: translateY(-1px); }
+  .btn svg { width: 20px; height: 20px; flex: none; }
+  .btn.ghost { background: rgba(11, 15, 20, .55); color: var(--ink); border-color: var(--line-2); backdrop-filter: blur(6px); }
+  .btn.ghost:hover { border-color: var(--amber); background: rgba(243, 177, 60, .1); }
+  .btn.small { min-height: 38px; padding: 0 14px; font-size: 14px; }
+
+  /* The ticker tape over the top bar, as on the in-game news channel. */
+  .tape { height: 34px; overflow: hidden; background: #070A0E; border-bottom: 1px solid var(--line); font: 500 13.5px/34px var(--mono); white-space: nowrap; }
+  .tape-track { display: inline-flex; animation: tape 60s linear infinite; }
+  .tape span { padding: 0 22px; color: var(--dim); }
+  .tape b { color: var(--ink); font-weight: 500; margin-right: 8px; }
+  @keyframes tape { to { transform: translateX(-50%); } }
+
+  /* Top bar */
+  .bar { position: sticky; top: 0; z-index: 20; background: rgba(11, 15, 20, .92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .bar .wrap { display: flex; align-items: center; gap: 22px; height: 66px; }
+  .bar .brand { display: flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; font: 500 19px/1 var(--sans); white-space: nowrap;
+    -webkit-text-stroke: .03em currentColor; }
+  .bar .brand img { width: 36px; height: 36px; border-radius: 8px; }
+  .bar .brand span { font: 500 11px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--amber); padding: 5px 8px;
+    border: 1px solid rgba(243, 177, 60, .5); border-radius: 4px; -webkit-text-stroke: 0; }
+  .bar nav { display: flex; gap: 22px; margin-left: auto; }
+  .bar nav a { white-space: nowrap; color: var(--dim); text-decoration: none; font-size: 15px; }
+  .bar nav a:hover { color: var(--amber); }
+
+  /* Hero: the penthouse trading floor at dusk, the logo in the sky above the city */
+  .hero { position: relative; background: var(--bg); }
+  .hero-art { position: relative; }
+  .hero-bg { width: 100%; aspect-ratio: 2560 / 1000; max-height: 86vh; min-height: 440px; object-fit: cover; object-position: 50% 60%; }
+  .hero-art::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(180deg, rgba(11, 15, 20, .55) 0%, rgba(11, 15, 20, .1) 30%, rgba(11, 15, 20, 0) 55%, rgba(11, 15, 20, .8) 86%, var(--bg) 100%); }
+  .hero h1 { position: absolute; z-index: 1; left: 50%; top: 10%; transform: translateX(-50%); width: min(720px, 60%); }
+  .hero h1 img { width: 100%; filter: drop-shadow(0 8px 22px rgba(0, 0, 0, .55)); }
+  .hero-in { text-align: center; padding-top: 0; padding-bottom: 92px; position: relative; z-index: 2; margin-top: -40px; }
+  .hero .tag { font: 500 clamp(20px, 2.3vw, 27px)/1.45 var(--sans); margin: 0 auto 22px; max-width: 32em; }
+  .pills { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 30px; }
+  .pill { display: inline-flex; align-items: center; gap: 8px; padding: 7px 13px; border-radius: 4px; background: var(--amber); color: #17110A; font: 500 13px/1.2 var(--mono); letter-spacing: .04em; }
+  .pill.line { background: rgba(11, 15, 20, .6); color: var(--ink); border: 1px solid var(--line-2); }
+  .pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px rgba(60, 207, 110, .25); }
+  .hero .buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+  /* Facts: a quote board */
+  .facts dl { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); margin: 0; background: var(--panel); border: 1px solid var(--line);
+    border-top: 2px solid var(--amber); border-radius: 8px; overflow: hidden; }
+  .facts div { padding: 18px 18px 20px; border-left: 1px solid var(--line); }
+  .facts div:first-child { border-left: 0; }
+  .facts dt { font: 500 11.5px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--dim); margin-bottom: 10px; }
+  .facts dd { margin: 0; font: 500 18px/1.3 var(--sans); }
+  .facts dd small { display: block; font: 400 13.5px/1.4 var(--sans); color: var(--dim); margin-top: 4px; }
+
+  /* Frames: a terminal window with three dots */
+  .frame { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 34px 8px 8px; box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .8); }
+  .frame::before { content: ""; position: absolute; top: 13px; left: 14px; width: 9px; height: 9px; border-radius: 50%; background: var(--red);
+    box-shadow: 15px 0 0 var(--amber), 30px 0 0 var(--green); }
+  .frame .fname { position: absolute; top: 8px; left: 0; right: 0; text-align: center; font: 500 12px/18px var(--mono); color: var(--dim); }
+  .frame video, .frame img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; border-radius: 4px; }
+  .under { display: flex; justify-content: space-between; gap: 10px 24px; flex-wrap: wrap; margin-top: 16px; color: var(--dim); font-size: 15px; }
+
+  /* Pitch */
+  .pitch { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 64px; align-items: start; }
+  .pitch .lead { font: 500 clamp(21px, 2.3vw, 26px)/1.45 var(--sans); margin: 16px 0 22px; color: var(--amber); }
+  .pitch p + p { margin-top: 16px; }
+  .pitch > div > p:not(.lead):not(.eyebrow) { color: #C9D2DC; }
+  .blurbs { margin-top: 30px; display: grid; gap: 14px; }
+  .blurb { background: var(--panel); border: 1px solid var(--line); border-left: 2px solid var(--amber); border-radius: 6px; padding: 14px 18px; font-size: 16px; }
+  .blurb header { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .blurb b { font: 500 11.5px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--dim); }
+  .copy { border: 1px solid var(--line-2); background: transparent; color: var(--amber); border-radius: 4px; padding: 4px 12px; font: 500 12px/1.4 var(--mono); cursor: pointer; }
+  .copy:hover { border-color: var(--amber); }
+  /* The freedom card: the monthly report the whole game races toward */
+  .report { position: sticky; top: 124px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; font-family: var(--mono); }
+  .report header { display: flex; justify-content: space-between; padding: 12px 18px; background: var(--panel-2); border-bottom: 1px solid var(--line); font-size: 12.5px; color: var(--dim); letter-spacing: .06em; }
+  .report .rows { padding: 16px 18px 6px; display: grid; gap: 9px; font-size: 15px; }
+  .report .rows div { display: flex; justify-content: space-between; gap: 12px; }
+  .report .rows span:first-child { color: var(--dim); }
+  .report .rows .sum { border-top: 1px dashed var(--line-2); padding-top: 10px; margin-top: 2px; }
+  .meter { margin: 14px 18px 0; height: 10px; border-radius: 5px; background: var(--line); overflow: hidden; }
+  .meter i { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, var(--amber), var(--green)); }
+  .report .free { margin: 20px 18px 0; padding: 18px; border: 1px solid rgba(60, 207, 110, .5); border-radius: 8px; background: rgba(60, 207, 110, .07); font-family: var(--sans); }
+  .report .free b { display: block; font: 500 13px/1 var(--mono); letter-spacing: .14em; color: var(--green); margin-bottom: 8px; }
+  .report .free p { font-size: 17px; line-height: 1.45; }
+  .report img { width: 72px; margin: 22px auto 22px; border-radius: 14px; }
+
+  /* Two paths: two order tickets */
+  .paths { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+  .ticket { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+  .ticket .t-head { display: flex; justify-content: space-between; align-items: center; padding: 16px 22px; border-bottom: 1px solid var(--line); background: var(--panel-2); }
+  .ticket .t-head b { font: 500 14px/1 var(--mono); letter-spacing: .14em; }
+  .ticket .t-head span { font: 500 12px/1 var(--mono); padding: 5px 8px; border-radius: 4px; }
+  .ticket.life .t-head b { color: var(--amber); } .ticket.life .t-head span { background: rgba(243, 177, 60, .14); color: var(--amber); }
+  .ticket.trader .t-head b { color: var(--green); } .ticket.trader .t-head span { background: rgba(60, 207, 110, .14); color: var(--green); }
+  .ticket img { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; cursor: zoom-in; }
+  .ticket .t-body { padding: 20px 22px 24px; display: grid; gap: 16px; }
+  .ticket dl { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px; font-family: var(--mono); font-size: 14.5px; }
+  .ticket dl div { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+  .ticket dt { color: var(--dim); } .ticket dd { margin: 0; text-align: right; }
+  .ticket p { color: #C9D2DC; font-size: 16px; }
+  .switch { margin-top: 18px; text-align: center; color: var(--dim); font-size: 15.5px; }
+  .switch b { color: var(--ink); font-weight: 500; }
+
+  /* Features */
+  .row { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 56px; align-items: center; margin-bottom: 76px; }
+  .row:nth-of-type(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
+  .row:nth-of-type(even) .frame { order: 2; }
+  .row .frame { cursor: zoom-in; }
+  .num { display: inline-block; font: 500 13px/1 var(--mono); color: var(--amber); margin-bottom: 14px; padding: 6px 9px; border: 1px solid rgba(243, 177, 60, .45); border-radius: 4px; }
+  .row h3 { font-size: clamp(26px, 2.8vw, 36px); margin-bottom: 14px; }
+  .row p { color: #C9D2DC; }
+  .row p + p { margin-top: 12px; color: var(--dim); font-size: 16px; }
+  .cmd { margin-top: 18px; display: inline-flex; gap: 10px; align-items: center; padding: 10px 14px; border-radius: 6px; background: #070A0E; border: 1px solid var(--line-2);
+    font: 500 14.5px/1 var(--mono); color: var(--ink); }
+  .cmd kbd { font: inherit; font-size: 12px; color: var(--dim); border: 1px solid var(--line-2); border-radius: 4px; padding: 3px 6px; }
+  .cmd .caret { color: var(--amber); }
+
+  /* Market eras: the scenario cards */
+  .eras { margin-top: 110px; padding: 96px 0 104px; background: linear-gradient(180deg, var(--bg-2), var(--bg)); border-block: 1px solid var(--line); }
+  .era-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+  .era { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 18px 18px 20px; display: flex; flex-direction: column; gap: 10px; }
+  .era svg { width: 100%; height: 64px; }
+  .era b { font: 500 18px/1.2 var(--sans); -webkit-text-stroke: .02em currentColor; }
+  .era p { font-size: 14.5px; color: var(--dim); line-height: 1.5; }
+  .era .stars { margin-top: auto; font-size: 16px; letter-spacing: 3px; color: var(--amber); }
+  .era .stars i { color: var(--line-2); font-style: normal; }
+  .extras { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+  .extra { border: 1px dashed var(--line-2); border-radius: 8px; padding: 16px 18px; font-size: 15px; color: var(--dim); }
+  .extra b { display: block; color: var(--ink); font-weight: 500; margin-bottom: 4px; }
+
+  /* Screenshots */
+  .gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .gallery button { padding: 0; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; cursor: zoom-in; background: var(--panel); position: relative; }
+  .gallery button:hover { border-color: var(--amber); }
+  .gallery img { width: 100%; height: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .3s; }
+  .gallery button:hover img { transform: scale(1.03); }
+
+  /* Downloads */
+  .assets { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+  .asset { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; color: var(--ink); text-decoration: none; transition: transform .15s, border-color .15s; }
+  .asset:hover { transform: translateY(-3px); border-color: var(--amber); }
+  .asset .pv { height: 176px; display: grid; place-items: center; padding: 16px; background: #070A0E;
+    background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 22px 22px; border-bottom: 1px solid var(--line); overflow: hidden; }
+  .asset .pv img { max-height: 144px; max-width: 100%; width: auto; object-fit: contain; border-radius: 4px; }
+  .asset .pv.light { background: #E9EDF1; }
+  .asset .pv.cover { padding: 0; }
+  .asset .pv.cover img { width: 100%; height: 100%; max-height: none; object-fit: cover; border-radius: 0; }
+  .asset .meta { padding: 14px 16px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .asset .meta b { font: 500 17px/1.2 var(--sans); display: block; }
+  .asset .meta small { color: var(--dim); font: 400 12.5px/1.4 var(--mono); }
+  .asset .dl { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; color: var(--amber); border: 1px solid var(--line-2); }
+  .asset:hover .dl { border-color: var(--amber); }
+  .asset .dl svg { width: 16px; height: 16px; }
+  .zip { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 24px; padding: 24px 28px; border-color: rgba(243, 177, 60, .45);
+    background: radial-gradient(120% 160% at 0% 0%, rgba(243, 177, 60, .14), var(--panel) 60%); }
+  .zip .big { width: 60px; height: 60px; flex: none; border-radius: 50%; border: 1px solid var(--amber); color: var(--amber); display: grid; place-items: center; }
+  .zip .big svg { width: 26px; height: 26px; }
+  .zip b { font: 500 24px/1.15 var(--sans); display: block; -webkit-text-stroke: .025em currentColor; }
+  .zip small { font-size: 15px; color: var(--dim); }
+  .zip .btn { margin-left: auto; }
+
+  /* Studio */
+  .duo { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 22px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 30px 32px; }
+  .panel h3 { margin-bottom: 12px; }
+  .panel p { color: var(--dim); font-size: 16.5px; }
+  .panel p + p { margin-top: 12px; }
+  .panel ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; font-size: 16.5px; }
+  .panel li span { display: block; font: 500 11.5px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--dim); margin-bottom: 6px; }
+
+  /* Closing */
+  .closing { position: relative; margin-top: 110px; padding: 140px 0 120px; text-align: center; isolation: isolate; overflow: hidden; }
+  .closing > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; z-index: -2; }
+  .closing::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(11, 15, 20, .35), rgba(11, 15, 20, .75) 50%, rgba(11, 15, 20, .94) 80%, var(--bg)); }
+  .closing h2 { font-size: clamp(34px, 4.6vw, 56px); text-shadow: 0 3px 16px rgba(0, 0, 0, .5); }
+  .closing p { color: #D5DCE3; margin: 14px auto 30px; max-width: 32em; }
+  .closing .buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .disclaimer { margin-top: 28px; font: 400 13.5px/1.5 var(--mono); color: var(--dim); }
+  footer { background: #070A0E; color: var(--dim); text-align: center; padding: 26px 24px 34px; font-size: 14px; border-top: 1px solid var(--line); }
+
+  /* Lightbox */
+  dialog { border: 0; padding: 0; background: transparent; max-width: min(1280px, calc(100vw - 32px)); width: 100%; overflow: visible; }
+  dialog::backdrop { background: rgba(5, 7, 10, .92); }
+  dialog img { width: 100%; height: auto; max-height: calc(100dvh - 120px); object-fit: contain; border-radius: 6px; outline: 1px solid var(--line-2); outline-offset: 6px; background: var(--bg); }
+  .lb-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; font: 500 14px/1.4 var(--mono); color: var(--ink); }
+  .lb-nav { display: flex; gap: 8px; }
+  .lb-nav button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; color: var(--ink); font-size: 20px; cursor: pointer; }
+  .lb-nav button:hover { border-color: var(--amber); color: var(--amber); }
+
+  /* Responsive */
+  @media (max-width: 1060px) {
+    .bar nav { display: none; }
+    .bar .btn { margin-left: auto; }
+    .facts dl { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .facts div:nth-child(4) { border-left: 0; }
+    .facts div:nth-child(n+4) { border-top: 1px solid var(--line); }
+    .era-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .assets { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .report { position: relative; top: 0; }
+  }
+  @media (max-width: 760px) {
+    body { font-size: 16.5px; }
+    .wrap { padding-inline: 16px; }
+    section { padding-top: 72px; }
+    .bar .wrap { height: 58px; gap: 10px; }
+    .bar .brand span { display: none; }
+    .hero-bg { min-height: 0; aspect-ratio: 4 / 3.4; object-position: 50% 70%; }
+    .hero h1 { width: 86%; top: 7%; }
+    .hero-in { margin-top: -20px; padding-bottom: 70px; }
+    .hero .buttons .btn { flex: 1 1 100%; }
+    .facts dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .facts div { padding: 14px 15px; }
+    .facts div:nth-child(odd) { border-left: 0; }
+    .facts div:nth-child(4) { border-left: 1px solid var(--line); }
+    .facts div:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .facts dd { font-size: 16.5px; }
+    .pitch, .row, .row:nth-of-type(even), .duo, .paths { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+    .row:nth-of-type(even) .frame { order: 0; }
+    .row { margin-bottom: 56px; }
+    .frame { padding: 28px 5px 5px; }
+    .frame::before { top: 10px; }
+    .frame .fname { top: 5px; }
+    .ticket dl { grid-template-columns: minmax(0, 1fr); }
+    .eras { margin-top: 80px; padding: 72px 0 80px; }
+    .era-grid, .extras { grid-template-columns: minmax(0, 1fr); }
+    .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .assets { grid-template-columns: minmax(0, 1fr); }
+    .zip { flex-direction: column; align-items: flex-start; }
+    .zip .btn { margin-left: 0; width: 100%; }
+    .closing { margin-top: 80px; padding: 96px 0 90px; }
+    .closing .btn { width: 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } .tape-track { animation: none; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="steam" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-9.96 9.2l5.36 2.21a2.8 2.8 0 0 1 1.6-.5l2.39-3.46v-.05a3.79 3.79 0 1 1 3.79 3.79h-.09l-3.4 2.43v.13a2.85 2.85 0 0 1-5.65.5L2.3 14.7A10 10 0 1 0 12 2Zm-4.72 15.2-1.23-.51a2.13 2.13 0 1 0 1.17-2.9l1.27.53a1.57 1.57 0 1 1-1.2 2.9Zm9.46-7.82a2.53 2.53 0 1 0-2.53 2.52 2.53 2.53 0 0 0 2.53-2.52Zm-4.42 0a1.9 1.9 0 1 1 1.9 1.9 1.9 1.9 0 0 1-1.9-1.9Z"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m-6-6 6 6 6-6M5 20h14"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></symbol>
+</svg>
+
+<div class="tape" aria-hidden="true"><div class="tape-track" id="tape"></div></div>
+<div class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="images/web/icon.png" alt="" width="36" height="36">Finance Life <span>Press kit</span></a>
+    <nav><a href="#trailer">Trailer</a><a href="#about">About</a><a href="#paths">Two paths</a><a href="#features">Features</a><a href="#eras">Scenarios</a><a href="#screenshots">Screenshots</a><a href="#assets">Downloads</a></nav>
+    <a class="btn small" href="https://store.steampowered.com/app/5870620/Finance_Life_Stock_Market_Investing_Simulator/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener"><svg><use href="#steam"/></svg>Wishlist</a>
+  </div>
+</div>
+
+<header class="hero" id="top">
+  <div class="hero-art">
+    <img class="hero-bg" src="images/web/hero.jpg" alt="A penthouse trading floor at dusk: a curved desk of monitors in front of the lit city" width="2560" height="827">
+    <h1><img src="images/web/logo_dark.png" alt="Finance Life: Stock Market &amp; Investing Simulator" width="1400" height="354"></h1>
+  </div>
+  <div class="wrap hero-in">
+    <p class="tag">Start with a paycheck, a student loan and a tiny apartment. Invest for the long run or quit your job to trade full-time, and race rent, inflation and rate hikes to financial freedom.</p>
+    <p class="pills"><span class="pill">On Steam 14 January 2027</span><span class="pill line"><span class="dot"></span>Free demo out now</span><span class="pill line">Windows · macOS · Linux</span></p>
+    <div class="buttons">
+      <a class="btn" href="https://store.steampowered.com/app/5870620/Finance_Life_Stock_Market_Investing_Simulator/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener"><svg><use href="#steam"/></svg>Wishlist on Steam</a>
+      <a class="btn ghost" href="#trailer"><svg><use href="#play"/></svg>Watch the trailer</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap facts">
+  <dl>
+    <div><dt>Developer</dt><dd>Mic Games<small>On Steam as CoddyKit · Istanbul</small></dd></div>
+    <div><dt>Release</dt><dd>14 January 2027<small>Free demo on Steam now</small></dd></div>
+    <div><dt>Platforms</dt><dd>Windows, macOS<small>Linux / SteamOS</small></dd></div>
+    <div><dt>Genre</dt><dd>Investing sim<small>Life sim · strategy · single-player</small></dd></div>
+    <div><dt>Languages</dt><dd title="English, Turkish, German, Spanish, French, Brazilian Portuguese, Russian, Japanese, Korean, Simplified Chinese">10 languages<small>EN TR DE ES FR PT-BR RU JA KO ZH</small></dd></div>
+    <div><dt>On Steam</dt><dd>99 achievements<small>Leaderboards · Steam Cloud</small></dd></div>
+  </dl>
+</div>
+
+<main>
+  <section id="trailer" class="wrap">
+    <div class="head">
+      <div><p class="eyebrow">Gameplay trailer</p><h2>From a bedroom desk to the penthouse</h2></div>
+      <p>The gameplay trailer at 1920×1080, recorded in the game. Free to embed or re-upload with coverage.</p>
+    </div>
+    <div class="frame"><span class="fname">finance-life-trailer.mp4</span><video src="video/finance-life-trailer.mp4" controls preload="metadata" playsinline poster="images/web/finance-life-trailer.jpg"></video></div>
+    <p class="under"><span>Gameplay Trailer · 1:06 · recorded in the game</span><a href="video/finance-life-trailer.mp4" download>Download the trailer (MP4)</a></p>
+  </section>
+
+  <section id="about" class="wrap pitch">
+    <div>
+      <p class="eyebrow">About the game</p>
+      <h2>Your whole financial life is the game.</h2>
+      <p class="lead">Every month the salary lands, rent and bills leave, and what is left is yours to grow.</p>
+      <p><b>Finance Life: Stock Market &amp; Investing Simulator</b> is a finance life sim with a real trading desk at
+         its heart. Start with an office job, a student loan and $1,000, or with $5,000 and nothing but the market.
+         Build savings, index funds, bonds, rental flats and businesses for passive income, or quit your job and trade
+         stocks, commodities, currencies and coins on a living, fictional market.</p>
+      <p>Both roads lead to the same number: financial freedom, the month your passive income pays for your life. On the
+         way, everything is connected. A rate hike raises your mortgage and knocks your growth stocks at once, taxes
+         punish impatience, your credit score sets your margin, and one bad trade can threaten the rent.</p>
+      <div class="blurbs">
+        <div class="blurb"><header><b>In one line</b><button class="copy" type="button">Copy</button></header>
+          <p data-copy>Finance Life is a stock market and investing simulator where your whole financial life is the game: start with a paycheck, a student loan and a tiny apartment, and race rent, inflation and rate hikes to financial freedom.</p></div>
+        <div class="blurb"><header><b>Short description</b><button class="copy" type="button">Copy</button></header>
+          <p data-copy>Start with a paycheck, a student loan and a tiny apartment. Invest patiently in funds, bonds, rentals and businesses, or quit your job to trade full-time on a living, fictional stock market, and race rent, inflation and rate hikes to financial freedom. Coming to Steam on 14 January 2027 for Windows, macOS and Linux; free demo out now.</p></div>
+      </div>
+    </div>
+    <aside class="report" aria-label="An in-game monthly report">
+      <header><span>MONTHLY REPORT</span><span>Y9 · M07</span></header>
+      <div class="rows">
+        <div><span>Rental net</span><span class="up">+$1,140</span></div>
+        <div><span>Dividends</span><span class="up">+$612</span></div>
+        <div><span>Bond coupons</span><span class="up">+$388</span></div>
+        <div><span>Business income</span><span class="up">+$455</span></div>
+        <div class="sum"><span>Passive income</span><span>$2,595</span></div>
+        <div><span>Living costs</span><span class="down">−$2,410</span></div>
+      </div>
+      <div class="meter"><i></i></div>
+      <div class="free"><b>▲ FINANCIAL FREEDOM</b><p>Your passive income now covers your costs.</p></div>
+      <img src="images/web/icon.png" alt="" width="256" height="256" loading="lazy">
+    </aside>
+  </section>
+
+  <section id="paths" class="wrap">
+    <div class="head"><div><p class="eyebrow">Two ways to start</p><h2>One career, two paths</h2></div>
+      <p>Pick a start, then change your mind whenever the numbers say so.</p></div>
+    <div class="paths">
+      <article class="ticket life">
+        <div class="t-head"><b>LIFE START</b><span>Salary + investing</span></div>
+        <img src="images/screenshots/thumbs/06-the-tiny-apartment.jpg" data-shot="5" alt="The tiny apartment: a desk with a laptop by the window" width="640" height="360" loading="lazy">
+        <div class="t-body">
+          <dl>
+            <div><dt>Bank</dt><dd>$1,000</dd></div>
+            <div><dt>Salary</dt><dd class="up">$2,400/mo</dd></div>
+            <div><dt>Student loan</dt><dd class="down">$12,000</dd></div>
+            <div><dt>Home</dt><dd>Tiny apartment</dd></div>
+          </dl>
+          <p>An office job at a listed company. Climb the office ladder, take courses, ask for promotions and put every spare dollar to work in savings, funds, bonds, rentals and businesses.</p>
+        </div>
+      </article>
+      <article class="ticket trader">
+        <div class="t-head"><b>TRADER START</b><span>Full-time desk</span></div>
+        <img src="images/screenshots/thumbs/04-the-trading-desk.jpg" data-shot="3" alt="The trading terminal: watchlist, candle chart and order ticket" width="640" height="360" loading="lazy">
+        <div class="t-body">
+          <dl>
+            <div><dt>Brokerage</dt><dd>$5,000</dd></div>
+            <div><dt>Salary</dt><dd class="down">None</dd></div>
+            <div><dt>Debt</dt><dd>$0</dd></div>
+            <div><dt>Home</dt><dd>Shared room</dd></div>
+          </dl>
+          <p>No job and no safety net: your account pays the rent. Trade the whole session and climb the desk from Intern to Fund Founder, whose management fee counts as passive income too.</p>
+        </div>
+      </article>
+    </div>
+    <p class="switch"><b>Switch any time:</b> quit the job when your account can carry you, or go back to an office when the market says no.</p>
+  </section>
+
+  <section id="features" class="wrap">
+    <div class="head"><div><p class="eyebrow">Features</p><h2>Everything is connected</h2></div>
+      <p>Every picture on this page is a screenshot from the game. Click one to see it large.</p></div>
+
+    <article class="row">
+      <div class="frame" data-shot="3"><span class="fname">Desk · QLLN · Intraday</span><img src="images/screenshots/04-the-trading-desk.jpg" alt="The trading terminal with a candle chart, a watchlist and the order ticket" loading="lazy" width="1920" height="1080"></div>
+      <div><span class="num">01 / MARKET</span><h3>A living, fictional market</h3>
+        <p>Stocks, commodities, currencies and coins, with intraday and daily candlestick charts and real order types: market, limit and stop, long and short.</p>
+        <p>A five-phase business cycle with a central bank, inflation, earnings seasons and a steady stream of breaking news moves every price.</p>
+        <span class="cmd"><kbd>Ctrl K</kbd><span><span class="caret">›</span> BUY 10 VTRL LMT 140</span></span></div>
+    </article>
+    <article class="row">
+      <div class="frame" data-shot="4"><span class="fname">City · Restaurant</span><img src="images/screenshots/05-run-a-business.jpg" alt="The city map with the player's restaurant and its monthly profit" loading="lazy" width="1920" height="1080"></div>
+      <div><span class="num">02 / ASSETS</span><h3>Build passive income</h3>
+        <p>Index funds, government and corporate bonds, rental flats with mortgages and eight businesses you can run yourself or hand to a manager.</p>
+        <p>Everything you own appears on a little 3D city that grows with you, from one rental to a whole neighbourhood.</p></div>
+    </article>
+    <article class="row">
+      <div class="frame" data-shot="0"><span class="fname">FLN · Live</span><img src="images/screenshots/01-breaking-news.jpg" alt="The FLN news channel: a major investment bank goes bankrupt" loading="lazy" width="1920" height="1080"></div>
+      <div><span class="num">03 / MACRO</span><h3>Rate hikes hit everything at once</h3>
+        <p>A central-bank rate hike raises a variable mortgage, knocks growth stocks and makes margin more expensive, all in the same month.</p>
+        <p>Taxes take their share of short-term gains, and a bad trade can threaten the rent: an empty brokerage goes on the credit card, and a missed payment hurts the credit that funds your leverage.</p></div>
+    </article>
+    <article class="row">
+      <div class="frame" data-shot="6"><span class="fname">Off the record</span><img src="images/screenshots/07-off-the-record.jpg" alt="An off-the-record insider tip with its regulator heat" loading="lazy" width="1920" height="1080"></div>
+      <div><span class="num">04 / CHOICES</span><h3>Shady offers, real consequences</h3>
+        <p>Optional off-the-record offers (an insider tip, a coin group, a "creative" tax filing) are crimes in the game.</p>
+        <p>Say no, or take the money and the regulator's attention: an investigation fines your grey gains and freezes your brokerage. They are never needed to win.</p></div>
+    </article>
+    <article class="row">
+      <div class="frame" data-shot="1"><span class="fname">Office · Penthouse</span><img src="images/screenshots/02-the-penthouse-desk.jpg" alt="The penthouse office with a curved desk of monitors" loading="lazy" width="1920" height="1080"></div>
+      <div><span class="num">05 / CAREER</span><h3>From a bedroom desk to the penthouse</h3>
+        <p>Your office grows with your net worth, from a laptop in a tiny apartment to a trading floor high above the city.</p>
+        <p>A step-by-step guide for your first month, a chain of guided goals and nine life chapters show the way, and pause, 1×, 2× and 4× speed let you play at your pace.</p></div>
+    </article>
+  </section>
+
+  <div class="eras" id="eras">
+    <div class="wrap">
+      <div class="head"><div><p class="eyebrow">Scenarios</p><h2>Replay the great market eras, fictionally</h2></div>
+        <p>Five scenarios inspired by famous market eras, with invented names and numbers. Beat an index saver for one to three stars and compare your result on each scenario's Steam leaderboard.</p></div>
+      <div class="era-grid">
+        <div class="era"><svg viewBox="0 0 200 64" preserveAspectRatio="none"><polyline fill="none" stroke="#3CCF6E" stroke-width="2.5" points="0,48 30,42 60,36 90,30 110,26 118,58 140,52 170,44 200,38"/></svg>
+          <b>Monday Meltdown</b><p>A calm bull market, then a one-day crash.</p><span class="stars">★★<i>★</i></span></div>
+        <div class="era"><svg viewBox="0 0 200 64" preserveAspectRatio="none"><polyline fill="none" stroke="#F3B13C" stroke-width="2.5" points="0,56 40,50 70,40 95,22 110,8 125,20 150,40 175,52 200,56"/></svg>
+          <b>Web Fever</b><p>A tech-stock bubble, then a long bear market.</p><span class="stars">★<i>★★</i></span></div>
+        <div class="era"><svg viewBox="0 0 200 64" preserveAspectRatio="none"><polyline fill="none" stroke="#EF5350" stroke-width="2.5" points="0,40 40,30 70,22 95,20 120,40 140,56 165,50 200,36"/></svg>
+          <b>Credit Crunch</b><p>A housing boom, rate hikes, falling banks.</p><span class="stars">★★★</span></div>
+        <div class="era"><svg viewBox="0 0 200 64" preserveAspectRatio="none"><polyline fill="none" stroke="#8B98A8" stroke-width="2.5" points="0,30 30,34 60,30 90,38 120,34 150,42 180,40 200,46"/></svg>
+          <b>Stagflation Street</b><p>High inflation and rates near 9%.</p><span class="stars">★<i>★★</i></span></div>
+        <div class="era"><svg viewBox="0 0 200 64" preserveAspectRatio="none"><polyline fill="none" stroke="#3CCF6E" stroke-width="2.5" points="0,58 40,54 70,46 90,30 105,6 118,34 135,50 165,46 200,52"/></svg>
+          <b>Coin Mania</b><p>Coins from day one: a bubble and a crash.</p><span class="stars">★★<i>★</i></span></div>
+      </div>
+      <div class="extras">
+        <div class="extra"><b>Start modifiers</b>High inflation, starting in debt, no raises, no margin or ironman.</div>
+        <div class="extra"><b>Weekly challenge</b>The same seed, scenario and modifier for every player, with its own leaderboard.</div>
+        <div class="extra"><b>After freedom</b>Race to retire early, double your freedom and pass on your estate.</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="screenshots" class="wrap">
+    <div class="head">
+      <div><p class="eyebrow">Screenshots</p><h2>Straight from the game</h2></div>
+      <p>8 shots at 1920×1080, the same as on the Steam page. Click one to see it large.</p>
+    </div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section id="assets" class="wrap">
+    <div class="head">
+      <div><p class="eyebrow">Downloads</p><h2>Logo and key art</h2></div>
+      <p>Free to use in coverage of the game. Everything is also in one zip.</p>
+    </div>
+    <div class="assets">
+      <a class="asset zip" href="finance-life-presskit.zip" download>
+        <span class="big"><svg><use href="#down"/></svg></span>
+        <span><b>Everything in one zip</b><small>Screenshots, key art, logos, icon, the trailer and the press release · 34 MB</small></span>
+        <span class="btn">Download .zip</span>
+      </a>
+      <a class="asset" href="images/logo.png" download><span class="pv"><img src="images/web/logo.png" alt="" loading="lazy"></span>
+        <span class="meta"><span><b>Logo</b><small>Transparent PNG · 2432×551</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+      <a class="asset" href="images/logo_dark.png" download><span class="pv light"><img src="images/web/logo_dark.png" alt="" loading="lazy"></span>
+        <span class="meta"><span><b>Logo, outlined</b><small>For light or busy art · 2336×590</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+      <a class="asset" href="images/icon.png" download><span class="pv"><img src="images/web/icon.png" alt="" loading="lazy"></span>
+        <span class="meta"><span><b>Game icon</b><small>PNG · 1024×1024</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+      <a class="asset" href="images/main_capsule.jpg" download><span class="pv cover"><img src="images/web/main_capsule.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><span><b>Key art</b><small>JPG · 1232×706</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+      <a class="asset" href="images/library_hero.jpg" download><span class="pv cover"><img src="images/web/library_hero.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><span><b>Wide art, no logo</b><small>JPG · 3840×1240</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+      <a class="asset" href="images/vertical_capsule.jpg" download><span class="pv"><img src="images/web/vertical_capsule.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><span><b>Key art, portrait</b><small>JPG · 748×896</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+      <a class="asset" href="images/library_capsule.jpg" download><span class="pv"><img src="images/web/library_capsule.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><span><b>Poster</b><small>JPG · 600×900</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+      <a class="asset" href="images/header_capsule.jpg" download><span class="pv cover"><img src="images/web/header_capsule.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><span><b>Header art</b><small>JPG · 920×430</small></span><span class="dl"><svg><use href="#down"/></svg></span></span></a>
+    </div>
+  </section>
+
+  <section id="studio" class="wrap">
+    <div class="duo">
+      <div class="panel">
+        <p class="eyebrow">The studio</p>
+        <h3>About Mic Games</h3>
+        <p>Mic Games is a small independent studio in Istanbul that has shipped more than a dozen mobile games. On Steam it
+           also makes <a href="https://store.steampowered.com/app/5624770/Politics_Tycoon_Corrupt_State/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener">Corrupt State</a>,
+           <a href="https://store.steampowered.com/app/5578220/Bag_Drop/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener">Bag Drop</a>
+           and <a href="https://store.steampowered.com/app/5551690/Grand_Avenue_Hotel/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener">Grand Avenue Hotel</a>.
+           Finance Life is published on Steam under the CoddyKit name.</p>
+        <p>Finance Life is a game: every market, company and price in it is fictional, and nothing in it is financial
+           advice. Read the <a href="press-release.md">press release</a> (plain text) or see our other games at
+           <a href="https://micgames.net">micgames.net</a> and all our press kits at <a href="https://press.micgames.net">press.micgames.net</a>.</p>
+      </div>
+      <div class="panel">
+        <p class="eyebrow">Get in touch</p>
+        <ul>
+          <li><span>Press &amp; keys</span><a href="mailto:info@micgames.net?subject=Finance%20Life%20press">info@micgames.net</a></li>
+          <li><span>Steam</span><a href="https://store.steampowered.com/app/5870620/Finance_Life_Stock_Market_Investing_Simulator/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener">store.steampowered.com/app/5870620</a></li>
+          <li><span>Website</span><a href="https://micgames.net">micgames.net</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="closing">
+    <img src="images/screenshots/02-the-penthouse-desk.jpg" alt="" width="1920" height="1080" loading="lazy">
+    <div class="wrap">
+      <p class="eyebrow">14 January 2027</p>
+      <h2>Your passive income is waiting.</h2>
+      <p>Finance Life comes to Steam on 14 January 2027. The free demo, the first twelve months of a career, is out now, and its save carries over to the full game.</p>
+      <div class="buttons">
+        <a class="btn" href="https://store.steampowered.com/app/5870620/Finance_Life_Stock_Market_Investing_Simulator/?utm_source=presskit&amp;utm_medium=web" target="_blank" rel="noopener"><svg><use href="#steam"/></svg>Wishlist on Steam</a>
+      </div>
+      <p class="disclaimer">A game. Every market, company and price is fictional. Nothing here is financial advice.</p>
+    </div>
+  </div>
+</main>
+
+<footer>Finance Life: Stock Market &amp; Investing Simulator © 2026 Mic Games / CoddyKit. Screenshots, art and video may be used for coverage of the game. <a href="mailto:info@micgames.net">info@micgames.net</a></footer>
+
+<dialog id="lightbox" aria-label="Screenshot">
+  <img alt="">
+  <div class="lb-bar">
+    <span><span id="lb-name"></span> · <a id="lb-full" href="#" download>Full-size JPG</a></span>
+    <span class="lb-nav"><button type="button" data-step="-1" aria-label="Previous">‹</button><button type="button" data-step="1" aria-label="Next">›</button><button type="button" data-close aria-label="Close">✕</button></span>
+  </div>
+</dialog>
+
+<script>
+  // The ticker tape: tickers and prices from the game's own fictional market.
+  const tape = [["MRDX", "1,158.40", 1.27], ["VTRL", "185.72", 0.20], ["QLLN", "92.70", -1.00], ["NXRO", "16.91", 1.87], ["BRMK", "102.34", 6.09],
+    ["SVNP", "41.42", 8.65], ["PTDN", "19.92", 1.54], ["HLVB", "76.06", 3.48], ["CRVC", "118.70", 0.09], ["MRLF", "84.24", -0.27], ["SHPR", "42.74", 6.64],
+    ["ORVT", "98.77", -2.21], ["TNDL", "23.18", 2.10], ["ORTB", "13.37", -1.95]]
+    .map(([t, p, c]) => `<span><b>${t}</b>${p} <em class="${c < 0 ? "down" : "up"}" style="font-style:normal">${c < 0 ? "▼" : "▲"} ${Math.abs(c).toFixed(2)}%</em></span>`).join("");
+  document.getElementById("tape").innerHTML = tape + tape;
+
+  const shots = ["01-breaking-news", "02-the-penthouse-desk", "03-your-city", "04-the-trading-desk", "05-run-a-business",
+    "06-the-tiny-apartment", "07-off-the-record", "08-your-first-month"];
+  const label = (s) => s.slice(3).replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase());
+  document.getElementById("gallery").innerHTML = shots.map((s, i) =>
+    `<button type="button" data-i="${i}" aria-label="${label(s)}"><img loading="lazy" src="images/screenshots/thumbs/${s}.jpg" alt="${label(s)}" width="640" height="360"></button>`).join("");
+
+  const box = document.getElementById("lightbox");
+  const boxImg = box.querySelector("img");
+  let at = 0;
+  const show = (i) => {
+    at = (i + shots.length) % shots.length;
+    boxImg.src = `images/screenshots/${shots[at]}.jpg`;
+    boxImg.alt = label(shots[at]);
+    document.getElementById("lb-name").textContent = `${at + 1} / ${shots.length} · ${label(shots[at])}`;
+    document.getElementById("lb-full").href = `images/screenshots/${shots[at]}.jpg`;
+  };
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("#gallery button[data-i], [data-shot]");
+    if (b) { show(+(b.dataset.i ?? b.dataset.shot)); box.showModal(); }
+  });
+  box.addEventListener("click", (e) => {
+    if (e.target === box || e.target.closest("[data-close]")) box.close();
+    const step = e.target.closest("[data-step]");
+    if (step) show(at + +step.dataset.step);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (!box.open) return;
+    if (e.key === "ArrowRight") show(at + 1);
+    if (e.key === "ArrowLeft") show(at - 1);
+  });
+
+  document.querySelectorAll(".copy").forEach((b) => b.addEventListener("click", async () => {
+    const text = b.closest(".blurb").querySelector("[data-copy]").textContent.trim();
+    try { await navigator.clipboard.writeText(text); b.textContent = "Copied"; } catch { b.textContent = "Select it"; }
+    setTimeout(() => (b.textContent = "Copy"), 1600);
+  }));
+</script>
+</body>
+</html>
